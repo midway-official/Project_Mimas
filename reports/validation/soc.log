@@ -1,0 +1,51 @@
+assembled 114 instructions into firmware/palprime.mem (4096 words)
+make: Entering directory '/home/midway/mips-course-project/build/soc_sim'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o soc_main.o /home/midway/mips-course-project/sim/soc_main.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o Vsoc_sim_top.o Vsoc_sim_top.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o Vsoc_sim_top__1.o Vsoc_sim_top__1.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow       -c -o Vsoc_sim_top__Slow.o Vsoc_sim_top__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow       -c -o Vsoc_sim_top__Syms.o Vsoc_sim_top__Syms.cpp
+ar -cr Vsoc_sim_top__ALL.a Vsoc_sim_top.o Vsoc_sim_top__1.o Vsoc_sim_top__Slow.o Vsoc_sim_top__Syms.o
+ranlib Vsoc_sim_top__ALL.a
+g++    soc_main.o verilated.o Vsoc_sim_top__ALL.a      -o Vsoc_sim_top
+make: Leaving directory '/home/midway/mips-course-project/build/soc_sim'
+zero input=0 result=0x0
+one input=1 result=0x0
+two input=2 result=0x7
+three input=3 result=0xf
+eleven input=11 result=0x3
+seventeen input=17 result=0x9
+twenty-three input=23 result=0x0
+one hundred one input=101 result=0x2
+one hundred thirty-one input=131 result=0x2
+two hundred fifty-seven input=257 result=0x9
+three hundred thirteen input=313 result=0xa
+composite palindrome input=585 result=0x0
+large prime input=65521 result=0x0
+maximum composite input=65535 result=0x0
+binary palindrome prime input=31727 result=0xc
+octal palindrome prime input=32183 result=0x4
+decimal palindrome prime input=39293 result=0x2
+hexadecimal palindrome prime input=4079 result=0x1
+SoC cases passed: 18
+make: Entering directory '/home/midway/mips-course-project/build/board_sim'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o board_main.o /home/midway/mips-course-project/sim/board_main.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o Vboard_sim_top.o Vboard_sim_top.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o Vboard_sim_top_palprime_soc.o Vboard_sim_top_palprime_soc.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o Vboard_sim_top_palprime_soc__1.o Vboard_sim_top_palprime_soc__1.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow      -Os -c -o Vboard_sim_top_palprime_soc__2.o Vboard_sim_top_palprime_soc__2.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow       -c -o Vboard_sim_top__Slow.o Vboard_sim_top__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow       -c -o Vboard_sim_top_palprime_soc__Slow.o Vboard_sim_top_palprime_soc__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow       -c -o Vboard_sim_top_palprime_soc__1__Slow.o Vboard_sim_top_palprime_soc__1__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow       -c -o Vboard_sim_top__Syms.o Vboard_sim_top__Syms.cpp
+ar -cr Vboard_sim_top__ALL.a Vboard_sim_top.o Vboard_sim_top_palprime_soc.o Vboard_sim_top_palprime_soc__1.o Vboard_sim_top_palprime_soc__2.o Vboard_sim_top__Slow.o Vboard_sim_top_palprime_soc__Slow.o Vboard_sim_top_palprime_soc__1__Slow.o Vboard_sim_top__Syms.o
+ranlib Vboard_sim_top__ALL.a
+g++    board_main.o verilated.o Vboard_sim_top__ALL.a      -o Vboard_sim_top
+make: Leaving directory '/home/midway/mips-course-project/build/board_sim'
+Both board pin scans passed, input=17 mask=9
+Both board pin scans passed, input=32183 mask=4
+Both board pin scans passed, input=39293 mask=2
+Both board pin scans passed, input=4079 mask=1
+Board simulation passed, 100 MHz cycles=11860903

@@ -1,0 +1,2 @@
+PROJECT_OK board=basys3 top=basys3_top part=xc7a35tcpg236-1 period=50.000 program_BRAM=4
+PROJECT_OK board=ego2 top=ego2_top part=xc7a35tcsg324-1 period=50.000 program_BRAM=4

@@ -1,0 +1,2 @@
+/home/midway/mips-course-project/build/cases/main cycles=3385 retired=780 stores=5 dual=321 younger_issued_first=245 branches=28 branch_operand_wait=11 hits=16 misses=12 fifo_kept=1 fifo_discarded=24 dual_retire=337 same_parity_writeback=86 recoveries=12 squashed_finished_writer=4 nested_cycles=21 simultaneous_division=0 simultaneous_div_issue=0 load_wait=6 load_with_alu=6 flush_during_refill=9 prefetch_during_branch=29
+First dispatch to last retirement: 780 instructions / 2349 CPU cycles = 0.332056 IPC

@@ -1,0 +1,43 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.2 (lin64) Build 2708876 Wed Nov  6 21:39:14 MST 2019
+| Date         : Sun Nov 29 23:31:11 2026
+| Host         : midway running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -hierarchical -file /home/midway/mips-course-project/build/board/ego2/hierarchy.rpt
+| Design       : ego2_top
+| Device       : 7a35tcsg324-1
+| Design State : Physopt postRoute
+------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------------+-----------------+------------+------------+---------+------+------+--------+--------+--------------+
+|         Instance         |      Module     | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP48 Blocks |
++--------------------------+-----------------+------------+------------+---------+------+------+--------+--------+--------------+
+| ego2_top                 |           (top) |      14009 |      13035 |     864 |  110 | 4988 |      6 |      0 |            0 |
+|   (ego2_top)             |           (top) |          1 |          1 |       0 |    0 |   20 |      0 |      0 |            0 |
+|   cpu_clock              | board_cpu_clock |          0 |          0 |       0 |    0 |    5 |      0 |      0 |            0 |
+|   display                |   board_display |          3 |          3 |       0 |    0 |   16 |      0 |      0 |            0 |
+|   inputs                 | board_io_filter |         39 |         39 |       0 |    0 |   71 |      0 |      0 |            0 |
+|   soc                    |    palprime_soc |      13966 |      12992 |     864 |  110 | 4876 |      6 |      0 |            0 |
+|     core                 |     mips32_core |      13882 |      12908 |     864 |  110 | 4853 |      2 |      0 |            0 |
+|       (core)             |     mips32_core |          0 |          0 |       0 |    0 |    4 |      0 |      0 |            0 |
+|       backend            |             isu |      11090 |      10628 |     352 |  110 | 4353 |      0 |      0 |            0 |
+|         (backend)        |             isu |       4714 |       4362 |     352 |    0 | 3225 |      0 |      0 |            0 |
+|         lane[0].unit     |             alu |       2903 |       2848 |       0 |   55 |  564 |      0 |      0 |            0 |
+|         lane[1].unit     |           alu_0 |       3479 |       3424 |       0 |   55 |  564 |      0 |      0 |            0 |
+|       fetch              |             ifu |        437 |        181 |     256 |    0 |  118 |      1 |      0 |            0 |
+|       instruction_buffer |      fetch_fifo |       1858 |       1858 |       0 |    0 |  262 |      0 |      0 |            0 |
+|       memory             |             lsu |        498 |        242 |     256 |    0 |  116 |      1 |      0 |            0 |
+|     memory               |       bram_mmio |         86 |         86 |       0 |    0 |   23 |      4 |      0 |            0 |
++--------------------------+-----------------+------------+------------+---------+------+------+--------+--------+--------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

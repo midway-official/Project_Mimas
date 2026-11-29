@@ -1,0 +1,2331 @@
+O3PipeView:fetch:6976:0x0030:0:1:andi  $s0, $t0, 0xffff
+O3PipeView:decode:6977
+O3PipeView:rename:6977
+O3PipeView:dispatch:6977
+O3PipeView:issue:6978
+O3PipeView:complete:6980
+O3PipeView:retire:6981
+O3PipeView:fetch:6976:0x0034:0:2:addu  $a0, $s0, $zero
+O3PipeView:decode:6978
+O3PipeView:rename:6978
+O3PipeView:dispatch:6978
+O3PipeView:issue:6981
+O3PipeView:complete:6983
+O3PipeView:retire:6984
+O3PipeView:fetch:6977:0x0038:0:3:jal   is_prime
+O3PipeView:decode:6978
+O3PipeView:rename:6978
+O3PipeView:dispatch:6978
+O3PipeView:issue:6979
+O3PipeView:complete:6981
+O3PipeView:retire:6984
+O3PipeView:fetch:6977:0x003c:0:4:sll   $zero, $zero, 0
+O3PipeView:decode:6979
+O3PipeView:rename:6979
+O3PipeView:dispatch:6979
+O3PipeView:issue:6980
+O3PipeView:complete:6982
+O3PipeView:retire:6985
+O3PipeView:fetch:6980:0x00e0:0:5:addu  $v0, $zero, $zero
+O3PipeView:decode:6981
+O3PipeView:rename:6981
+O3PipeView:dispatch:6981
+O3PipeView:issue:6982
+O3PipeView:complete:6984
+O3PipeView:retire:6985
+O3PipeView:fetch:6980:0x00e4:0:6:sltiu $t0, $a0, 2
+O3PipeView:decode:6981
+O3PipeView:rename:6981
+O3PipeView:dispatch:6981
+O3PipeView:issue:6984
+O3PipeView:complete:6986
+O3PipeView:retire:6987
+O3PipeView:fetch:6981:0x00e8:0:7:bne   $t0, $zero, prime_return
+O3PipeView:decode:6982
+O3PipeView:rename:6982
+O3PipeView:dispatch:6982
+O3PipeView:issue:6987
+O3PipeView:complete:6989
+O3PipeView:retire:6990
+O3PipeView:fetch:6981:0x00ec:0:8:sll   $zero, $zero, 0
+O3PipeView:decode:6982
+O3PipeView:rename:6982
+O3PipeView:dispatch:6982
+O3PipeView:issue:6983
+O3PipeView:complete:6985
+O3PipeView:retire:6990
+O3PipeView:fetch:6982:0x00f0:0:9:addiu $t0, $zero, 2
+O3PipeView:decode:6983
+O3PipeView:rename:6983
+O3PipeView:dispatch:6983
+O3PipeView:issue:6984
+O3PipeView:complete:6986
+O3PipeView:retire:6991
+O3PipeView:fetch:6982:0x00f4:0:10:beq   $a0, $t0, prime_yes
+O3PipeView:decode:6984
+O3PipeView:rename:6984
+O3PipeView:dispatch:6984
+O3PipeView:issue:6988
+O3PipeView:complete:6990
+O3PipeView:retire:6991
+O3PipeView:fetch:6983:0x00f8:0:11:sll   $zero, $zero, 0
+O3PipeView:decode:6984
+O3PipeView:rename:6984
+O3PipeView:dispatch:6984
+O3PipeView:issue:6985
+O3PipeView:complete:6987
+O3PipeView:retire:6992
+O3PipeView:fetch:6983:0x00fc:0:12:andi  $t0, $a0, 1
+O3PipeView:decode:6985
+O3PipeView:rename:6985
+O3PipeView:dispatch:6985
+O3PipeView:issue:6986
+O3PipeView:complete:6988
+O3PipeView:retire:6992
+O3PipeView:fetch:6985:0x0100:0:13:beq   $t0, $zero, prime_return
+O3PipeView:decode:6986
+O3PipeView:rename:6986
+O3PipeView:dispatch:6986
+O3PipeView:issue:6989
+O3PipeView:complete:6991
+O3PipeView:retire:6993
+O3PipeView:fetch:6985:0x0104:0:14:sll   $zero, $zero, 0
+O3PipeView:decode:6986
+O3PipeView:rename:6986
+O3PipeView:dispatch:6986
+O3PipeView:issue:6987
+O3PipeView:complete:6989
+O3PipeView:retire:6993
+O3PipeView:fetch:6986:0x0108:0:15:addiu $t1, $zero, 3
+O3PipeView:decode:6987
+O3PipeView:rename:6987
+O3PipeView:dispatch:6987
+O3PipeView:issue:6989
+O3PipeView:complete:6991
+O3PipeView:retire:6994
+O3PipeView:fetch:6986:0x010c:0:16:addiu $t2, $zero, 9
+O3PipeView:decode:6987
+O3PipeView:rename:6987
+O3PipeView:dispatch:6987
+O3PipeView:issue:6988
+O3PipeView:complete:6990
+O3PipeView:retire:6994
+O3PipeView:fetch:6987:0x0110:0:17:sltu  $t3, $a0, $t2
+O3PipeView:decode:6988
+O3PipeView:rename:6988
+O3PipeView:dispatch:6988
+O3PipeView:issue:6991
+O3PipeView:complete:6993
+O3PipeView:retire:6995
+O3PipeView:fetch:6987:0x0114:0:18:bne   $t3, $zero, prime_yes
+O3PipeView:decode:6989
+O3PipeView:rename:6989
+O3PipeView:dispatch:6989
+O3PipeView:issue:6994
+O3PipeView:complete:6996
+O3PipeView:retire:6997
+O3PipeView:fetch:6988:0x0118:0:19:sll   $zero, $zero, 0
+O3PipeView:decode:6989
+O3PipeView:rename:6989
+O3PipeView:dispatch:6989
+O3PipeView:issue:6990
+O3PipeView:complete:6992
+O3PipeView:retire:6997
+O3PipeView:fetch:6988:0x011c:0:20:modu  $v0, $a0, $t1
+O3PipeView:decode:6990
+O3PipeView:rename:6990
+O3PipeView:dispatch:6990
+O3PipeView:issue:6992
+O3PipeView:complete:7002
+O3PipeView:retire:7003
+O3PipeView:fetch:6990:0x0120:0:21:beq   $v0, $zero, prime_return
+O3PipeView:decode:6991
+O3PipeView:rename:6991
+O3PipeView:dispatch:6991
+O3PipeView:issue:7003
+O3PipeView:complete:7005
+O3PipeView:retire:7006
+O3PipeView:fetch:6990:0x0124:0:22:sll   $zero, $zero, 0
+O3PipeView:decode:6991
+O3PipeView:rename:6991
+O3PipeView:dispatch:6991
+O3PipeView:issue:6992
+O3PipeView:complete:6994
+O3PipeView:retire:7006
+O3PipeView:fetch:6991:0x0128:0:23:sll   $t4, $t1, 2
+O3PipeView:decode:6992
+O3PipeView:rename:6992
+O3PipeView:dispatch:6992
+O3PipeView:issue:6993
+O3PipeView:complete:6995
+O3PipeView:retire:7007
+O3PipeView:fetch:6991:0x012c:0:24:addu  $t2, $t2, $t4
+O3PipeView:decode:6993
+O3PipeView:rename:6993
+O3PipeView:dispatch:6993
+O3PipeView:issue:6996
+O3PipeView:complete:6998
+O3PipeView:retire:7007
+O3PipeView:fetch:6992:0x0130:0:25:addiu $t2, $t2, 4
+O3PipeView:decode:6994
+O3PipeView:rename:6994
+O3PipeView:dispatch:6994
+O3PipeView:issue:6999
+O3PipeView:complete:7001
+O3PipeView:retire:7008
+O3PipeView:fetch:6992:0x0134:0:26:addiu $t1, $t1, 2
+O3PipeView:decode:6994
+O3PipeView:rename:6994
+O3PipeView:dispatch:6994
+O3PipeView:issue:6995
+O3PipeView:complete:6997
+O3PipeView:retire:7008
+O3PipeView:fetch:6994:0x0138:0:27:j     prime_loop
+O3PipeView:decode:6995
+O3PipeView:rename:6995
+O3PipeView:dispatch:6995
+O3PipeView:issue:6997
+O3PipeView:complete:6999
+O3PipeView:retire:7009
+O3PipeView:fetch:6994:0x013c:0:28:sll   $zero, $zero, 0
+O3PipeView:decode:6995
+O3PipeView:rename:6995
+O3PipeView:dispatch:6995
+O3PipeView:issue:6996
+O3PipeView:complete:6998
+O3PipeView:retire:7009
+O3PipeView:fetch:6996:0x0110:0:29:sltu  $t3, $a0, $t2
+O3PipeView:decode:6997
+O3PipeView:rename:6997
+O3PipeView:dispatch:6997
+O3PipeView:issue:7002
+O3PipeView:complete:7004
+O3PipeView:retire:7010
+O3PipeView:fetch:6996:0x0114:0:30:bne   $t3, $zero, prime_yes
+O3PipeView:decode:6998
+O3PipeView:rename:6998
+O3PipeView:dispatch:6998
+O3PipeView:issue:7005
+O3PipeView:complete:7007
+O3PipeView:retire:7010
+O3PipeView:fetch:6997:0x0118:0:31:sll   $zero, $zero, 0
+O3PipeView:decode:6998
+O3PipeView:rename:6998
+O3PipeView:dispatch:6998
+O3PipeView:issue:6999
+O3PipeView:complete:7001
+O3PipeView:retire:7011
+O3PipeView:fetch:6997:0x011c:0:32:modu  $v0, $a0, $t1
+O3PipeView:decode:6999
+O3PipeView:rename:6999
+O3PipeView:dispatch:6999
+O3PipeView:issue:7000
+O3PipeView:complete:7010
+O3PipeView:retire:7011
+O3PipeView:fetch:6999:0x0120:0:33:beq   $v0, $zero, prime_return
+O3PipeView:decode:7000
+O3PipeView:rename:7000
+O3PipeView:dispatch:7000
+O3PipeView:issue:7011
+O3PipeView:complete:7013
+O3PipeView:retire:7014
+O3PipeView:fetch:6999:0x0124:0:34:sll   $zero, $zero, 0
+O3PipeView:decode:7000
+O3PipeView:rename:7000
+O3PipeView:dispatch:7000
+O3PipeView:issue:7001
+O3PipeView:complete:7003
+O3PipeView:retire:7014
+O3PipeView:fetch:7000:0x0128:0:35:sll   $t4, $t1, 2
+O3PipeView:decode:7001
+O3PipeView:rename:7001
+O3PipeView:dispatch:7001
+O3PipeView:issue:7002
+O3PipeView:complete:7004
+O3PipeView:retire:7015
+O3PipeView:fetch:7000:0x012c:0:36:addu  $t2, $t2, $t4
+O3PipeView:decode:7004
+O3PipeView:rename:7004
+O3PipeView:dispatch:7004
+O3PipeView:issue:7005
+O3PipeView:complete:7007
+O3PipeView:retire:7015
+O3PipeView:fetch:7001:0x0130:0:37:addiu $t2, $t2, 4
+O3PipeView:decode:7007
+O3PipeView:rename:7007
+O3PipeView:dispatch:7007
+O3PipeView:issue:7009
+O3PipeView:complete:7011
+O3PipeView:retire:7016
+O3PipeView:fetch:7001:0x0134:0:38:addiu $t1, $t1, 2
+O3PipeView:decode:7007
+O3PipeView:rename:7007
+O3PipeView:dispatch:7007
+O3PipeView:issue:7008
+O3PipeView:complete:7010
+O3PipeView:retire:7016
+O3PipeView:fetch:7005:0x0138:0:39:j     prime_loop
+O3PipeView:decode:7008
+O3PipeView:rename:7008
+O3PipeView:dispatch:7008
+O3PipeView:issue:7010
+O3PipeView:complete:7012
+O3PipeView:retire:7017
+O3PipeView:fetch:7005:0x013c:0:40:sll   $zero, $zero, 0
+O3PipeView:decode:7008
+O3PipeView:rename:7008
+O3PipeView:dispatch:7008
+O3PipeView:issue:7009
+O3PipeView:complete:7011
+O3PipeView:retire:7017
+O3PipeView:fetch:7009:0x0110:0:41:sltu  $t3, $a0, $t2
+O3PipeView:decode:7010
+O3PipeView:rename:7010
+O3PipeView:dispatch:7010
+O3PipeView:issue:7012
+O3PipeView:complete:7014
+O3PipeView:retire:7018
+O3PipeView:fetch:7009:0x0114:0:42:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7011
+O3PipeView:rename:7011
+O3PipeView:dispatch:7011
+O3PipeView:issue:7015
+O3PipeView:complete:7017
+O3PipeView:retire:7018
+O3PipeView:fetch:7010:0x0118:0:43:sll   $zero, $zero, 0
+O3PipeView:decode:7011
+O3PipeView:rename:7011
+O3PipeView:dispatch:7011
+O3PipeView:issue:7012
+O3PipeView:complete:7014
+O3PipeView:retire:7019
+O3PipeView:fetch:7010:0x011c:0:44:modu  $v0, $a0, $t1
+O3PipeView:decode:7012
+O3PipeView:rename:7012
+O3PipeView:dispatch:7012
+O3PipeView:issue:7013
+O3PipeView:complete:7023
+O3PipeView:retire:7024
+O3PipeView:fetch:7012:0x0120:0:45:beq   $v0, $zero, prime_return
+O3PipeView:decode:7013
+O3PipeView:rename:7013
+O3PipeView:dispatch:7013
+O3PipeView:issue:7024
+O3PipeView:complete:7026
+O3PipeView:retire:7027
+O3PipeView:fetch:7012:0x0124:0:46:sll   $zero, $zero, 0
+O3PipeView:decode:7013
+O3PipeView:rename:7013
+O3PipeView:dispatch:7013
+O3PipeView:issue:7014
+O3PipeView:complete:7016
+O3PipeView:retire:7027
+O3PipeView:fetch:7013:0x0128:0:47:sll   $t4, $t1, 2
+O3PipeView:decode:7014
+O3PipeView:rename:7014
+O3PipeView:dispatch:7014
+O3PipeView:issue:7015
+O3PipeView:complete:7017
+O3PipeView:retire:7028
+O3PipeView:fetch:7013:0x012c:0:48:addu  $t2, $t2, $t4
+O3PipeView:decode:7015
+O3PipeView:rename:7015
+O3PipeView:dispatch:7015
+O3PipeView:issue:7018
+O3PipeView:complete:7020
+O3PipeView:retire:7028
+O3PipeView:fetch:7014:0x0130:0:49:addiu $t2, $t2, 4
+O3PipeView:decode:7016
+O3PipeView:rename:7016
+O3PipeView:dispatch:7016
+O3PipeView:issue:7022
+O3PipeView:complete:7024
+O3PipeView:retire:7029
+O3PipeView:fetch:7014:0x0134:0:50:addiu $t1, $t1, 2
+O3PipeView:decode:7016
+O3PipeView:rename:7016
+O3PipeView:dispatch:7016
+O3PipeView:issue:7017
+O3PipeView:complete:7019
+O3PipeView:retire:7029
+O3PipeView:fetch:7016:0x0138:0:51:j     prime_loop
+O3PipeView:decode:7017
+O3PipeView:rename:7017
+O3PipeView:dispatch:7017
+O3PipeView:issue:7018
+O3PipeView:complete:7020
+O3PipeView:retire:7030
+O3PipeView:fetch:7016:0x013c:0:52:sll   $zero, $zero, 0
+O3PipeView:decode:7017
+O3PipeView:rename:7017
+O3PipeView:dispatch:7017
+O3PipeView:issue:7019
+O3PipeView:complete:7021
+O3PipeView:retire:7030
+O3PipeView:fetch:7018:0x0110:0:53:sltu  $t3, $a0, $t2
+O3PipeView:decode:7019
+O3PipeView:rename:7019
+O3PipeView:dispatch:7019
+O3PipeView:issue:7025
+O3PipeView:complete:7027
+O3PipeView:retire:7031
+O3PipeView:fetch:7018:0x0114:0:54:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7020
+O3PipeView:rename:7020
+O3PipeView:dispatch:7020
+O3PipeView:issue:7028
+O3PipeView:complete:7030
+O3PipeView:retire:7031
+O3PipeView:fetch:7019:0x0118:0:55:sll   $zero, $zero, 0
+O3PipeView:decode:7020
+O3PipeView:rename:7020
+O3PipeView:dispatch:7020
+O3PipeView:issue:7021
+O3PipeView:complete:7023
+O3PipeView:retire:7032
+O3PipeView:fetch:7019:0x011c:0:56:modu  $v0, $a0, $t1
+O3PipeView:decode:7021
+O3PipeView:rename:7021
+O3PipeView:dispatch:7021
+O3PipeView:issue:7022
+O3PipeView:complete:7032
+O3PipeView:retire:7033
+O3PipeView:fetch:7021:0x0120:0:57:beq   $v0, $zero, prime_return
+O3PipeView:decode:7022
+O3PipeView:rename:7022
+O3PipeView:dispatch:7022
+O3PipeView:issue:7033
+O3PipeView:complete:7035
+O3PipeView:retire:7036
+O3PipeView:fetch:7021:0x0124:0:58:sll   $zero, $zero, 0
+O3PipeView:decode:7022
+O3PipeView:rename:7022
+O3PipeView:dispatch:7022
+O3PipeView:issue:7023
+O3PipeView:complete:7025
+O3PipeView:retire:7036
+O3PipeView:fetch:7022:0x0128:0:59:sll   $t4, $t1, 2
+O3PipeView:decode:7023
+O3PipeView:rename:7023
+O3PipeView:dispatch:7023
+O3PipeView:issue:7024
+O3PipeView:complete:7026
+O3PipeView:retire:7037
+O3PipeView:fetch:7022:0x012c:0:60:addu  $t2, $t2, $t4
+O3PipeView:decode:7025
+O3PipeView:rename:7025
+O3PipeView:dispatch:7025
+O3PipeView:issue:7027
+O3PipeView:complete:7029
+O3PipeView:retire:7037
+O3PipeView:fetch:7023:0x0130:0:61:addiu $t2, $t2, 4
+O3PipeView:decode:7028
+O3PipeView:rename:7028
+O3PipeView:dispatch:7028
+O3PipeView:issue:7030
+O3PipeView:complete:7032
+O3PipeView:retire:7038
+O3PipeView:fetch:7023:0x0134:0:62:addiu $t1, $t1, 2
+O3PipeView:decode:7028
+O3PipeView:rename:7028
+O3PipeView:dispatch:7028
+O3PipeView:issue:7029
+O3PipeView:complete:7031
+O3PipeView:retire:7038
+O3PipeView:fetch:7026:0x0138:0:63:j     prime_loop
+O3PipeView:decode:7029
+O3PipeView:rename:7029
+O3PipeView:dispatch:7029
+O3PipeView:issue:7031
+O3PipeView:complete:7033
+O3PipeView:retire:7039
+O3PipeView:fetch:7026:0x013c:0:64:sll   $zero, $zero, 0
+O3PipeView:decode:7029
+O3PipeView:rename:7029
+O3PipeView:dispatch:7029
+O3PipeView:issue:7031
+O3PipeView:complete:7033
+O3PipeView:retire:7039
+O3PipeView:fetch:7030:0x0110:0:65:sltu  $t3, $a0, $t2
+O3PipeView:decode:7031
+O3PipeView:rename:7031
+O3PipeView:dispatch:7031
+O3PipeView:issue:7033
+O3PipeView:complete:7035
+O3PipeView:retire:7040
+O3PipeView:fetch:7030:0x0114:0:66:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7032
+O3PipeView:rename:7032
+O3PipeView:dispatch:7032
+O3PipeView:issue:7036
+O3PipeView:complete:7038
+O3PipeView:retire:7040
+O3PipeView:fetch:7031:0x0118:0:67:sll   $zero, $zero, 0
+O3PipeView:decode:7032
+O3PipeView:rename:7032
+O3PipeView:dispatch:7032
+O3PipeView:issue:7034
+O3PipeView:complete:7036
+O3PipeView:retire:7041
+O3PipeView:fetch:7031:0x011c:0:68:modu  $v0, $a0, $t1
+O3PipeView:decode:7033
+O3PipeView:rename:7033
+O3PipeView:dispatch:7033
+O3PipeView:issue:7034
+O3PipeView:complete:7044
+O3PipeView:retire:7045
+O3PipeView:fetch:7033:0x0120:0:69:beq   $v0, $zero, prime_return
+O3PipeView:decode:7034
+O3PipeView:rename:7034
+O3PipeView:dispatch:7034
+O3PipeView:issue:7046
+O3PipeView:complete:7048
+O3PipeView:retire:7049
+O3PipeView:fetch:7033:0x0124:0:70:sll   $zero, $zero, 0
+O3PipeView:decode:7034
+O3PipeView:rename:7034
+O3PipeView:dispatch:7034
+O3PipeView:issue:7035
+O3PipeView:complete:7037
+O3PipeView:retire:7049
+O3PipeView:fetch:7034:0x0128:0:71:sll   $t4, $t1, 2
+O3PipeView:decode:7035
+O3PipeView:rename:7035
+O3PipeView:dispatch:7035
+O3PipeView:issue:7036
+O3PipeView:complete:7038
+O3PipeView:retire:7050
+O3PipeView:fetch:7034:0x012c:0:72:addu  $t2, $t2, $t4
+O3PipeView:decode:7036
+O3PipeView:rename:7036
+O3PipeView:dispatch:7036
+O3PipeView:issue:7039
+O3PipeView:complete:7041
+O3PipeView:retire:7050
+O3PipeView:fetch:7035:0x0130:0:73:addiu $t2, $t2, 4
+O3PipeView:decode:7037
+O3PipeView:rename:7037
+O3PipeView:dispatch:7037
+O3PipeView:issue:7042
+O3PipeView:complete:7044
+O3PipeView:retire:7051
+O3PipeView:fetch:7035:0x0134:0:74:addiu $t1, $t1, 2
+O3PipeView:decode:7037
+O3PipeView:rename:7037
+O3PipeView:dispatch:7037
+O3PipeView:issue:7038
+O3PipeView:complete:7040
+O3PipeView:retire:7051
+O3PipeView:fetch:7037:0x0138:0:75:j     prime_loop
+O3PipeView:decode:7038
+O3PipeView:rename:7038
+O3PipeView:dispatch:7038
+O3PipeView:issue:7040
+O3PipeView:complete:7042
+O3PipeView:retire:7052
+O3PipeView:fetch:7037:0x013c:0:76:sll   $zero, $zero, 0
+O3PipeView:decode:7038
+O3PipeView:rename:7038
+O3PipeView:dispatch:7038
+O3PipeView:issue:7039
+O3PipeView:complete:7041
+O3PipeView:retire:7052
+O3PipeView:fetch:7039:0x0110:0:77:sltu  $t3, $a0, $t2
+O3PipeView:decode:7040
+O3PipeView:rename:7040
+O3PipeView:dispatch:7040
+O3PipeView:issue:7045
+O3PipeView:complete:7047
+O3PipeView:retire:7053
+O3PipeView:fetch:7039:0x0114:0:78:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7041
+O3PipeView:rename:7041
+O3PipeView:dispatch:7041
+O3PipeView:issue:7048
+O3PipeView:complete:7050
+O3PipeView:retire:7053
+O3PipeView:fetch:7040:0x0118:0:79:sll   $zero, $zero, 0
+O3PipeView:decode:7041
+O3PipeView:rename:7041
+O3PipeView:dispatch:7041
+O3PipeView:issue:7043
+O3PipeView:complete:7045
+O3PipeView:retire:7054
+O3PipeView:fetch:7040:0x011c:0:80:modu  $v0, $a0, $t1
+O3PipeView:decode:7042
+O3PipeView:rename:7042
+O3PipeView:dispatch:7042
+O3PipeView:issue:7043
+O3PipeView:complete:7053
+O3PipeView:retire:7054
+O3PipeView:fetch:7042:0x0120:0:81:beq   $v0, $zero, prime_return
+O3PipeView:decode:7043
+O3PipeView:rename:7043
+O3PipeView:dispatch:7043
+O3PipeView:issue:7054
+O3PipeView:complete:7056
+O3PipeView:retire:7057
+O3PipeView:fetch:7042:0x0124:0:82:sll   $zero, $zero, 0
+O3PipeView:decode:7043
+O3PipeView:rename:7043
+O3PipeView:dispatch:7043
+O3PipeView:issue:7044
+O3PipeView:complete:7046
+O3PipeView:retire:7057
+O3PipeView:fetch:7043:0x0128:0:83:sll   $t4, $t1, 2
+O3PipeView:decode:7044
+O3PipeView:rename:7044
+O3PipeView:dispatch:7044
+O3PipeView:issue:7045
+O3PipeView:complete:7047
+O3PipeView:retire:7058
+O3PipeView:fetch:7043:0x012c:0:84:addu  $t2, $t2, $t4
+O3PipeView:decode:7046
+O3PipeView:rename:7046
+O3PipeView:dispatch:7046
+O3PipeView:issue:7048
+O3PipeView:complete:7050
+O3PipeView:retire:7058
+O3PipeView:fetch:7044:0x0130:0:85:addiu $t2, $t2, 4
+O3PipeView:decode:7050
+O3PipeView:rename:7050
+O3PipeView:dispatch:7050
+O3PipeView:issue:7051
+O3PipeView:complete:7053
+O3PipeView:retire:7059
+O3PipeView:fetch:7044:0x0134:0:86:addiu $t1, $t1, 2
+O3PipeView:decode:7050
+O3PipeView:rename:7050
+O3PipeView:dispatch:7050
+O3PipeView:issue:7052
+O3PipeView:complete:7054
+O3PipeView:retire:7059
+O3PipeView:fetch:7047:0x0138:0:87:j     prime_loop
+O3PipeView:decode:7051
+O3PipeView:rename:7051
+O3PipeView:dispatch:7051
+O3PipeView:issue:7053
+O3PipeView:complete:7055
+O3PipeView:retire:7060
+O3PipeView:fetch:7047:0x013c:0:88:sll   $zero, $zero, 0
+O3PipeView:decode:7051
+O3PipeView:rename:7051
+O3PipeView:dispatch:7051
+O3PipeView:issue:7052
+O3PipeView:complete:7054
+O3PipeView:retire:7060
+O3PipeView:fetch:7052:0x0110:0:89:sltu  $t3, $a0, $t2
+O3PipeView:decode:7053
+O3PipeView:rename:7053
+O3PipeView:dispatch:7053
+O3PipeView:issue:7054
+O3PipeView:complete:7056
+O3PipeView:retire:7061
+O3PipeView:fetch:7052:0x0114:0:90:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7054
+O3PipeView:rename:7054
+O3PipeView:dispatch:7054
+O3PipeView:issue:7057
+O3PipeView:complete:7059
+O3PipeView:retire:7061
+O3PipeView:fetch:7053:0x0118:0:91:sll   $zero, $zero, 0
+O3PipeView:decode:7054
+O3PipeView:rename:7054
+O3PipeView:dispatch:7054
+O3PipeView:issue:7055
+O3PipeView:complete:7057
+O3PipeView:retire:7062
+O3PipeView:fetch:7053:0x011c:0:92:modu  $v0, $a0, $t1
+O3PipeView:decode:7055
+O3PipeView:rename:7055
+O3PipeView:dispatch:7055
+O3PipeView:issue:7056
+O3PipeView:complete:7066
+O3PipeView:retire:7067
+O3PipeView:fetch:7055:0x0120:0:93:beq   $v0, $zero, prime_return
+O3PipeView:decode:7056
+O3PipeView:rename:7056
+O3PipeView:dispatch:7056
+O3PipeView:issue:7067
+O3PipeView:complete:7069
+O3PipeView:retire:7070
+O3PipeView:fetch:7055:0x0124:0:94:sll   $zero, $zero, 0
+O3PipeView:decode:7056
+O3PipeView:rename:7056
+O3PipeView:dispatch:7056
+O3PipeView:issue:7057
+O3PipeView:complete:7059
+O3PipeView:retire:7070
+O3PipeView:fetch:7056:0x0128:0:95:sll   $t4, $t1, 2
+O3PipeView:decode:7057
+O3PipeView:rename:7057
+O3PipeView:dispatch:7057
+O3PipeView:issue:7058
+O3PipeView:complete:7060
+O3PipeView:retire:7071
+O3PipeView:fetch:7056:0x012c:0:96:addu  $t2, $t2, $t4
+O3PipeView:decode:7058
+O3PipeView:rename:7058
+O3PipeView:dispatch:7058
+O3PipeView:issue:7061
+O3PipeView:complete:7063
+O3PipeView:retire:7071
+O3PipeView:fetch:7057:0x0130:0:97:addiu $t2, $t2, 4
+O3PipeView:decode:7059
+O3PipeView:rename:7059
+O3PipeView:dispatch:7059
+O3PipeView:issue:7065
+O3PipeView:complete:7067
+O3PipeView:retire:7072
+O3PipeView:fetch:7057:0x0134:0:98:addiu $t1, $t1, 2
+O3PipeView:decode:7059
+O3PipeView:rename:7059
+O3PipeView:dispatch:7059
+O3PipeView:issue:7060
+O3PipeView:complete:7062
+O3PipeView:retire:7072
+O3PipeView:fetch:7059:0x0138:0:99:j     prime_loop
+O3PipeView:decode:7060
+O3PipeView:rename:7060
+O3PipeView:dispatch:7060
+O3PipeView:issue:7061
+O3PipeView:complete:7063
+O3PipeView:retire:7073
+O3PipeView:fetch:7059:0x013c:0:100:sll   $zero, $zero, 0
+O3PipeView:decode:7060
+O3PipeView:rename:7060
+O3PipeView:dispatch:7060
+O3PipeView:issue:7062
+O3PipeView:complete:7064
+O3PipeView:retire:7073
+O3PipeView:fetch:7061:0x0110:0:101:sltu  $t3, $a0, $t2
+O3PipeView:decode:7062
+O3PipeView:rename:7062
+O3PipeView:dispatch:7062
+O3PipeView:issue:7068
+O3PipeView:complete:7070
+O3PipeView:retire:7074
+O3PipeView:fetch:7061:0x0114:0:102:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7063
+O3PipeView:rename:7063
+O3PipeView:dispatch:7063
+O3PipeView:issue:7071
+O3PipeView:complete:7073
+O3PipeView:retire:7074
+O3PipeView:fetch:7062:0x0118:0:103:sll   $zero, $zero, 0
+O3PipeView:decode:7063
+O3PipeView:rename:7063
+O3PipeView:dispatch:7063
+O3PipeView:issue:7064
+O3PipeView:complete:7066
+O3PipeView:retire:7075
+O3PipeView:fetch:7062:0x011c:0:104:modu  $v0, $a0, $t1
+O3PipeView:decode:7064
+O3PipeView:rename:7064
+O3PipeView:dispatch:7064
+O3PipeView:issue:7065
+O3PipeView:complete:7075
+O3PipeView:retire:7076
+O3PipeView:fetch:7064:0x0120:0:105:beq   $v0, $zero, prime_return
+O3PipeView:decode:7065
+O3PipeView:rename:7065
+O3PipeView:dispatch:7065
+O3PipeView:issue:7076
+O3PipeView:complete:7078
+O3PipeView:retire:7079
+O3PipeView:fetch:7064:0x0124:0:106:sll   $zero, $zero, 0
+O3PipeView:decode:7065
+O3PipeView:rename:7065
+O3PipeView:dispatch:7065
+O3PipeView:issue:7066
+O3PipeView:complete:7068
+O3PipeView:retire:7079
+O3PipeView:fetch:7065:0x0128:0:107:sll   $t4, $t1, 2
+O3PipeView:decode:7066
+O3PipeView:rename:7066
+O3PipeView:dispatch:7066
+O3PipeView:issue:7067
+O3PipeView:complete:7069
+O3PipeView:retire:7080
+O3PipeView:fetch:7065:0x012c:0:108:addu  $t2, $t2, $t4
+O3PipeView:decode:7068
+O3PipeView:rename:7068
+O3PipeView:dispatch:7068
+O3PipeView:issue:7070
+O3PipeView:complete:7072
+O3PipeView:retire:7080
+O3PipeView:fetch:7066:0x0130:0:109:addiu $t2, $t2, 4
+O3PipeView:decode:7071
+O3PipeView:rename:7071
+O3PipeView:dispatch:7071
+O3PipeView:issue:7073
+O3PipeView:complete:7075
+O3PipeView:retire:7081
+O3PipeView:fetch:7066:0x0134:0:110:addiu $t1, $t1, 2
+O3PipeView:decode:7071
+O3PipeView:rename:7071
+O3PipeView:dispatch:7071
+O3PipeView:issue:7072
+O3PipeView:complete:7074
+O3PipeView:retire:7081
+O3PipeView:fetch:7069:0x0138:0:111:j     prime_loop
+O3PipeView:decode:7072
+O3PipeView:rename:7072
+O3PipeView:dispatch:7072
+O3PipeView:issue:7074
+O3PipeView:complete:7076
+O3PipeView:retire:7082
+O3PipeView:fetch:7069:0x013c:0:112:sll   $zero, $zero, 0
+O3PipeView:decode:7072
+O3PipeView:rename:7072
+O3PipeView:dispatch:7072
+O3PipeView:issue:7074
+O3PipeView:complete:7076
+O3PipeView:retire:7082
+O3PipeView:fetch:7073:0x0110:0:113:sltu  $t3, $a0, $t2
+O3PipeView:decode:7074
+O3PipeView:rename:7074
+O3PipeView:dispatch:7074
+O3PipeView:issue:7076
+O3PipeView:complete:7078
+O3PipeView:retire:7083
+O3PipeView:fetch:7073:0x0114:0:114:bne   $t3, $zero, prime_yes
+O3PipeView:decode:7075
+O3PipeView:rename:7075
+O3PipeView:dispatch:7075
+O3PipeView:issue:7079
+O3PipeView:complete:7081
+O3PipeView:retire:7083
+O3PipeView:fetch:7074:0x0118:0:115:sll   $zero, $zero, 0
+O3PipeView:decode:7075
+O3PipeView:rename:7075
+O3PipeView:dispatch:7075
+O3PipeView:issue:7077
+O3PipeView:complete:7079
+O3PipeView:retire:7084
+O3PipeView:fetch:7085:0x0140:0:116:addiu $v0, $zero, 1
+O3PipeView:decode:7086
+O3PipeView:rename:7086
+O3PipeView:dispatch:7086
+O3PipeView:issue:7087
+O3PipeView:complete:7089
+O3PipeView:retire:7090
+O3PipeView:fetch:7085:0x0144:0:117:jr    $ra
+O3PipeView:decode:7086
+O3PipeView:rename:7086
+O3PipeView:dispatch:7086
+O3PipeView:issue:7087
+O3PipeView:complete:7089
+O3PipeView:retire:7090
+O3PipeView:fetch:7086:0x0148:0:118:sll   $zero, $zero, 0
+O3PipeView:decode:7087
+O3PipeView:rename:7087
+O3PipeView:dispatch:7087
+O3PipeView:issue:7088
+O3PipeView:complete:7090
+O3PipeView:retire:7091
+O3PipeView:fetch:7092:0x0040:0:119:addu  $s1, $v0, $zero
+O3PipeView:decode:7093
+O3PipeView:rename:7093
+O3PipeView:dispatch:7093
+O3PipeView:issue:7094
+O3PipeView:complete:7096
+O3PipeView:retire:7097
+O3PipeView:fetch:7092:0x0044:0:120:addu  $s2, $zero, $zero
+O3PipeView:decode:7093
+O3PipeView:rename:7093
+O3PipeView:dispatch:7093
+O3PipeView:issue:7094
+O3PipeView:complete:7096
+O3PipeView:retire:7097
+O3PipeView:fetch:7093:0x0048:0:121:beq   $s1, $zero, show_result
+O3PipeView:decode:7094
+O3PipeView:rename:7094
+O3PipeView:dispatch:7094
+O3PipeView:issue:7097
+O3PipeView:complete:7099
+O3PipeView:retire:7100
+O3PipeView:fetch:7093:0x004c:0:122:sll   $zero, $zero, 0
+O3PipeView:decode:7094
+O3PipeView:rename:7094
+O3PipeView:dispatch:7094
+O3PipeView:issue:7095
+O3PipeView:complete:7097
+O3PipeView:retire:7100
+O3PipeView:fetch:7094:0x0050:0:123:addu  $a0, $s0, $zero
+O3PipeView:decode:7095
+O3PipeView:rename:7095
+O3PipeView:dispatch:7095
+O3PipeView:issue:7096
+O3PipeView:complete:7098
+O3PipeView:retire:7101
+O3PipeView:fetch:7094:0x0054:0:124:addiu $a1, $zero, 1
+O3PipeView:decode:7095
+O3PipeView:rename:7095
+O3PipeView:dispatch:7095
+O3PipeView:issue:7096
+O3PipeView:complete:7098
+O3PipeView:retire:7101
+O3PipeView:fetch:7095:0x0058:0:125:jal   is_palindrome
+O3PipeView:decode:7096
+O3PipeView:rename:7096
+O3PipeView:dispatch:7096
+O3PipeView:issue:7098
+O3PipeView:complete:7100
+O3PipeView:retire:7102
+O3PipeView:fetch:7095:0x005c:0:126:sll   $zero, $zero, 0
+O3PipeView:decode:7096
+O3PipeView:rename:7096
+O3PipeView:dispatch:7096
+O3PipeView:issue:7097
+O3PipeView:complete:7099
+O3PipeView:retire:7102
+O3PipeView:fetch:7097:0x014c:0:127:addu  $t0, $a0, $zero
+O3PipeView:decode:7098
+O3PipeView:rename:7098
+O3PipeView:dispatch:7098
+O3PipeView:issue:7099
+O3PipeView:complete:7101
+O3PipeView:retire:7103
+O3PipeView:fetch:7098:0x0150:0:128:addu  $t1, $zero, $zero
+O3PipeView:decode:7099
+O3PipeView:rename:7099
+O3PipeView:dispatch:7099
+O3PipeView:issue:7100
+O3PipeView:complete:7102
+O3PipeView:retire:7103
+O3PipeView:fetch:7098:0x0154:0:129:addu  $t2, $a0, $zero
+O3PipeView:decode:7099
+O3PipeView:rename:7099
+O3PipeView:dispatch:7099
+O3PipeView:issue:7100
+O3PipeView:complete:7102
+O3PipeView:retire:7104
+O3PipeView:fetch:7099:0x0158:0:130:addiu $t5, $zero, 1
+O3PipeView:decode:7100
+O3PipeView:rename:7100
+O3PipeView:dispatch:7100
+O3PipeView:issue:7101
+O3PipeView:complete:7103
+O3PipeView:retire:7104
+O3PipeView:fetch:7099:0x015c:0:131:beq   $a1, $zero, decimal_loop_setup
+O3PipeView:decode:7100
+O3PipeView:rename:7100
+O3PipeView:dispatch:7100
+O3PipeView:issue:7101
+O3PipeView:complete:7103
+O3PipeView:retire:7105
+O3PipeView:fetch:7100:0x0160:0:132:sll   $zero, $zero, 0
+O3PipeView:decode:7101
+O3PipeView:rename:7101
+O3PipeView:dispatch:7101
+O3PipeView:issue:7102
+O3PipeView:complete:7104
+O3PipeView:retire:7105
+O3PipeView:fetch:7100:0x0164:0:133:sllv  $t6, $t5, $a1
+O3PipeView:decode:7101
+O3PipeView:rename:7101
+O3PipeView:dispatch:7101
+O3PipeView:issue:7104
+O3PipeView:complete:7106
+O3PipeView:retire:7107
+O3PipeView:fetch:7101:0x0168:0:134:addiu $t6, $t6, -1
+O3PipeView:decode:7102
+O3PipeView:rename:7102
+O3PipeView:dispatch:7102
+O3PipeView:issue:7107
+O3PipeView:complete:7109
+O3PipeView:retire:7110
+O3PipeView:fetch:7101:0x016c:0:135:and   $t4, $t2, $t6
+O3PipeView:decode:7103
+O3PipeView:rename:7103
+O3PipeView:dispatch:7103
+O3PipeView:issue:7110
+O3PipeView:complete:7112
+O3PipeView:retire:7113
+O3PipeView:fetch:7102:0x0170:0:136:srlv  $t3, $t2, $a1
+O3PipeView:decode:7103
+O3PipeView:rename:7103
+O3PipeView:dispatch:7103
+O3PipeView:issue:7104
+O3PipeView:complete:7106
+O3PipeView:retire:7113
+O3PipeView:fetch:7102:0x0174:0:137:sllv  $t1, $t1, $a1
+O3PipeView:decode:7104
+O3PipeView:rename:7104
+O3PipeView:dispatch:7104
+O3PipeView:issue:7105
+O3PipeView:complete:7107
+O3PipeView:retire:7114
+O3PipeView:fetch:7104:0x0178:0:138:or    $t1, $t1, $t4
+O3PipeView:decode:7105
+O3PipeView:rename:7105
+O3PipeView:dispatch:7105
+O3PipeView:issue:7113
+O3PipeView:complete:7115
+O3PipeView:retire:7116
+O3PipeView:fetch:7104:0x017c:0:139:addu  $t2, $t3, $zero
+O3PipeView:decode:7105
+O3PipeView:rename:7105
+O3PipeView:dispatch:7105
+O3PipeView:issue:7107
+O3PipeView:complete:7109
+O3PipeView:retire:7116
+O3PipeView:fetch:7105:0x0180:0:140:bne   $t2, $zero, power_loop
+O3PipeView:decode:7106
+O3PipeView:rename:7106
+O3PipeView:dispatch:7106
+O3PipeView:issue:7111
+O3PipeView:complete:7113
+O3PipeView:retire:7117
+O3PipeView:fetch:7105:0x0184:0:141:sll   $zero, $zero, 0
+O3PipeView:decode:7106
+O3PipeView:rename:7106
+O3PipeView:dispatch:7106
+O3PipeView:issue:7108
+O3PipeView:complete:7110
+O3PipeView:retire:7117
+O3PipeView:fetch:7107:0x016c:0:142:and   $t4, $t2, $t6
+O3PipeView:decode:7108
+O3PipeView:rename:7108
+O3PipeView:dispatch:7108
+O3PipeView:issue:7111
+O3PipeView:complete:7113
+O3PipeView:retire:7118
+O3PipeView:fetch:7108:0x0170:0:143:srlv  $t3, $t2, $a1
+O3PipeView:decode:7109
+O3PipeView:rename:7109
+O3PipeView:dispatch:7109
+O3PipeView:issue:7110
+O3PipeView:complete:7112
+O3PipeView:retire:7118
+O3PipeView:fetch:7108:0x0174:0:144:sllv  $t1, $t1, $a1
+O3PipeView:decode:7109
+O3PipeView:rename:7109
+O3PipeView:dispatch:7109
+O3PipeView:issue:7116
+O3PipeView:complete:7118
+O3PipeView:retire:7119
+O3PipeView:fetch:7109:0x0178:0:145:or    $t1, $t1, $t4
+O3PipeView:decode:7110
+O3PipeView:rename:7110
+O3PipeView:dispatch:7110
+O3PipeView:issue:7119
+O3PipeView:complete:7121
+O3PipeView:retire:7122
+O3PipeView:fetch:7109:0x017c:0:146:addu  $t2, $t3, $zero
+O3PipeView:decode:7110
+O3PipeView:rename:7110
+O3PipeView:dispatch:7110
+O3PipeView:issue:7113
+O3PipeView:complete:7115
+O3PipeView:retire:7122
+O3PipeView:fetch:7110:0x0180:0:147:bne   $t2, $zero, power_loop
+O3PipeView:decode:7111
+O3PipeView:rename:7111
+O3PipeView:dispatch:7111
+O3PipeView:issue:7117
+O3PipeView:complete:7119
+O3PipeView:retire:7123
+O3PipeView:fetch:7110:0x0184:0:148:sll   $zero, $zero, 0
+O3PipeView:decode:7111
+O3PipeView:rename:7111
+O3PipeView:dispatch:7111
+O3PipeView:issue:7112
+O3PipeView:complete:7114
+O3PipeView:retire:7123
+O3PipeView:fetch:7112:0x016c:0:149:and   $t4, $t2, $t6
+O3PipeView:decode:7113
+O3PipeView:rename:7113
+O3PipeView:dispatch:7113
+O3PipeView:issue:7117
+O3PipeView:complete:7119
+O3PipeView:retire:7124
+O3PipeView:fetch:7113:0x0170:0:150:srlv  $t3, $t2, $a1
+O3PipeView:decode:7114
+O3PipeView:rename:7114
+O3PipeView:dispatch:7114
+O3PipeView:issue:7116
+O3PipeView:complete:7118
+O3PipeView:retire:7124
+O3PipeView:fetch:7113:0x0174:0:151:sllv  $t1, $t1, $a1
+O3PipeView:decode:7114
+O3PipeView:rename:7114
+O3PipeView:dispatch:7114
+O3PipeView:issue:7122
+O3PipeView:complete:7124
+O3PipeView:retire:7125
+O3PipeView:fetch:7114:0x0178:0:152:or    $t1, $t1, $t4
+O3PipeView:decode:7115
+O3PipeView:rename:7115
+O3PipeView:dispatch:7115
+O3PipeView:issue:7125
+O3PipeView:complete:7127
+O3PipeView:retire:7128
+O3PipeView:fetch:7114:0x017c:0:153:addu  $t2, $t3, $zero
+O3PipeView:decode:7115
+O3PipeView:rename:7115
+O3PipeView:dispatch:7115
+O3PipeView:issue:7119
+O3PipeView:complete:7121
+O3PipeView:retire:7128
+O3PipeView:fetch:7115:0x0180:0:154:bne   $t2, $zero, power_loop
+O3PipeView:decode:7117
+O3PipeView:rename:7117
+O3PipeView:dispatch:7117
+O3PipeView:issue:7123
+O3PipeView:complete:7125
+O3PipeView:retire:7129
+O3PipeView:fetch:7115:0x0184:0:155:sll   $zero, $zero, 0
+O3PipeView:decode:7117
+O3PipeView:rename:7117
+O3PipeView:dispatch:7117
+O3PipeView:issue:7118
+O3PipeView:complete:7120
+O3PipeView:retire:7129
+O3PipeView:fetch:7118:0x016c:0:156:and   $t4, $t2, $t6
+O3PipeView:decode:7119
+O3PipeView:rename:7119
+O3PipeView:dispatch:7119
+O3PipeView:issue:7123
+O3PipeView:complete:7125
+O3PipeView:retire:7130
+O3PipeView:fetch:7119:0x0170:0:157:srlv  $t3, $t2, $a1
+O3PipeView:decode:7120
+O3PipeView:rename:7120
+O3PipeView:dispatch:7120
+O3PipeView:issue:7122
+O3PipeView:complete:7124
+O3PipeView:retire:7130
+O3PipeView:fetch:7119:0x0174:0:158:sllv  $t1, $t1, $a1
+O3PipeView:decode:7120
+O3PipeView:rename:7120
+O3PipeView:dispatch:7120
+O3PipeView:issue:7128
+O3PipeView:complete:7130
+O3PipeView:retire:7131
+O3PipeView:fetch:7120:0x0178:0:159:or    $t1, $t1, $t4
+O3PipeView:decode:7121
+O3PipeView:rename:7121
+O3PipeView:dispatch:7121
+O3PipeView:issue:7131
+O3PipeView:complete:7133
+O3PipeView:retire:7134
+O3PipeView:fetch:7120:0x017c:0:160:addu  $t2, $t3, $zero
+O3PipeView:decode:7121
+O3PipeView:rename:7121
+O3PipeView:dispatch:7121
+O3PipeView:issue:7125
+O3PipeView:complete:7127
+O3PipeView:retire:7134
+O3PipeView:fetch:7121:0x0180:0:161:bne   $t2, $zero, power_loop
+O3PipeView:decode:7123
+O3PipeView:rename:7123
+O3PipeView:dispatch:7123
+O3PipeView:issue:7129
+O3PipeView:complete:7131
+O3PipeView:retire:7135
+O3PipeView:fetch:7121:0x0184:0:162:sll   $zero, $zero, 0
+O3PipeView:decode:7123
+O3PipeView:rename:7123
+O3PipeView:dispatch:7123
+O3PipeView:issue:7124
+O3PipeView:complete:7126
+O3PipeView:retire:7135
+O3PipeView:fetch:7124:0x016c:0:163:and   $t4, $t2, $t6
+O3PipeView:decode:7125
+O3PipeView:rename:7125
+O3PipeView:dispatch:7125
+O3PipeView:issue:7129
+O3PipeView:complete:7131
+O3PipeView:retire:7136
+O3PipeView:fetch:7125:0x0170:0:164:srlv  $t3, $t2, $a1
+O3PipeView:decode:7126
+O3PipeView:rename:7126
+O3PipeView:dispatch:7126
+O3PipeView:issue:7128
+O3PipeView:complete:7130
+O3PipeView:retire:7136
+O3PipeView:fetch:7125:0x0174:0:165:sllv  $t1, $t1, $a1
+O3PipeView:decode:7126
+O3PipeView:rename:7126
+O3PipeView:dispatch:7126
+O3PipeView:issue:7134
+O3PipeView:complete:7136
+O3PipeView:retire:7137
+O3PipeView:fetch:7126:0x0178:0:166:or    $t1, $t1, $t4
+O3PipeView:decode:7127
+O3PipeView:rename:7127
+O3PipeView:dispatch:7127
+O3PipeView:issue:7137
+O3PipeView:complete:7139
+O3PipeView:retire:7140
+O3PipeView:fetch:7126:0x017c:0:167:addu  $t2, $t3, $zero
+O3PipeView:decode:7127
+O3PipeView:rename:7127
+O3PipeView:dispatch:7127
+O3PipeView:issue:7131
+O3PipeView:complete:7133
+O3PipeView:retire:7140
+O3PipeView:fetch:7127:0x0180:0:168:bne   $t2, $zero, power_loop
+O3PipeView:decode:7129
+O3PipeView:rename:7129
+O3PipeView:dispatch:7129
+O3PipeView:issue:7134
+O3PipeView:complete:7136
+O3PipeView:retire:7141
+O3PipeView:fetch:7127:0x0184:0:169:sll   $zero, $zero, 0
+O3PipeView:decode:7129
+O3PipeView:rename:7129
+O3PipeView:dispatch:7129
+O3PipeView:issue:7130
+O3PipeView:complete:7132
+O3PipeView:retire:7141
+O3PipeView:fetch:7130:0x016c:0:170:and   $t4, $t2, $t6
+O3PipeView:decode:7131
+O3PipeView:rename:7131
+O3PipeView:dispatch:7131
+O3PipeView:issue:7135
+O3PipeView:complete:7137
+O3PipeView:retire:7142
+O3PipeView:fetch:7131:0x0170:0:171:srlv  $t3, $t2, $a1
+O3PipeView:decode:7132
+O3PipeView:rename:7132
+O3PipeView:dispatch:7132
+O3PipeView:issue:7135
+O3PipeView:complete:7137
+O3PipeView:retire:7142
+O3PipeView:fetch:7131:0x0174:0:172:sllv  $t1, $t1, $a1
+O3PipeView:decode:7132
+O3PipeView:rename:7132
+O3PipeView:dispatch:7132
+O3PipeView:issue:7140
+O3PipeView:complete:7142
+O3PipeView:retire:7143
+O3PipeView:fetch:7132:0x0178:0:173:or    $t1, $t1, $t4
+O3PipeView:decode:7133
+O3PipeView:rename:7133
+O3PipeView:dispatch:7133
+O3PipeView:issue:7143
+O3PipeView:complete:7145
+O3PipeView:retire:7146
+O3PipeView:fetch:7132:0x017c:0:174:addu  $t2, $t3, $zero
+O3PipeView:decode:7133
+O3PipeView:rename:7133
+O3PipeView:dispatch:7133
+O3PipeView:issue:7138
+O3PipeView:complete:7140
+O3PipeView:retire:7146
+O3PipeView:fetch:7133:0x0180:0:175:bne   $t2, $zero, power_loop
+O3PipeView:decode:7135
+O3PipeView:rename:7135
+O3PipeView:dispatch:7135
+O3PipeView:issue:7141
+O3PipeView:complete:7143
+O3PipeView:retire:7147
+O3PipeView:fetch:7133:0x0184:0:176:sll   $zero, $zero, 0
+O3PipeView:decode:7135
+O3PipeView:rename:7135
+O3PipeView:dispatch:7135
+O3PipeView:issue:7136
+O3PipeView:complete:7138
+O3PipeView:retire:7147
+O3PipeView:fetch:7136:0x016c:0:177:and   $t4, $t2, $t6
+O3PipeView:decode:7137
+O3PipeView:rename:7137
+O3PipeView:dispatch:7137
+O3PipeView:issue:7142
+O3PipeView:complete:7144
+O3PipeView:retire:7148
+O3PipeView:fetch:7137:0x0170:0:178:srlv  $t3, $t2, $a1
+O3PipeView:decode:7138
+O3PipeView:rename:7138
+O3PipeView:dispatch:7138
+O3PipeView:issue:7141
+O3PipeView:complete:7143
+O3PipeView:retire:7148
+O3PipeView:fetch:7137:0x0174:0:179:sllv  $t1, $t1, $a1
+O3PipeView:decode:7138
+O3PipeView:rename:7138
+O3PipeView:dispatch:7138
+O3PipeView:issue:7146
+O3PipeView:complete:7148
+O3PipeView:retire:7149
+O3PipeView:fetch:7138:0x0178:0:180:or    $t1, $t1, $t4
+O3PipeView:decode:7139
+O3PipeView:rename:7139
+O3PipeView:dispatch:7139
+O3PipeView:issue:7149
+O3PipeView:complete:7151
+O3PipeView:retire:7152
+O3PipeView:fetch:7138:0x017c:0:181:addu  $t2, $t3, $zero
+O3PipeView:decode:7139
+O3PipeView:rename:7139
+O3PipeView:dispatch:7139
+O3PipeView:issue:7144
+O3PipeView:complete:7146
+O3PipeView:retire:7152
+O3PipeView:fetch:7139:0x0180:0:182:bne   $t2, $zero, power_loop
+O3PipeView:decode:7141
+O3PipeView:rename:7141
+O3PipeView:dispatch:7141
+O3PipeView:issue:7147
+O3PipeView:complete:7149
+O3PipeView:retire:7153
+O3PipeView:fetch:7139:0x0184:0:183:sll   $zero, $zero, 0
+O3PipeView:decode:7141
+O3PipeView:rename:7141
+O3PipeView:dispatch:7141
+O3PipeView:issue:7142
+O3PipeView:complete:7144
+O3PipeView:retire:7153
+O3PipeView:fetch:7142:0x016c:0:184:and   $t4, $t2, $t6
+O3PipeView:decode:7143
+O3PipeView:rename:7143
+O3PipeView:dispatch:7143
+O3PipeView:issue:7147
+O3PipeView:complete:7149
+O3PipeView:retire:7154
+O3PipeView:fetch:7143:0x0170:0:185:srlv  $t3, $t2, $a1
+O3PipeView:decode:7144
+O3PipeView:rename:7144
+O3PipeView:dispatch:7144
+O3PipeView:issue:7148
+O3PipeView:complete:7150
+O3PipeView:retire:7154
+O3PipeView:fetch:7143:0x0174:0:186:sllv  $t1, $t1, $a1
+O3PipeView:decode:7144
+O3PipeView:rename:7144
+O3PipeView:dispatch:7144
+O3PipeView:issue:7152
+O3PipeView:complete:7154
+O3PipeView:retire:7155
+O3PipeView:fetch:7144:0x0178:0:187:or    $t1, $t1, $t4
+O3PipeView:decode:7145
+O3PipeView:rename:7145
+O3PipeView:dispatch:7145
+O3PipeView:issue:7155
+O3PipeView:complete:7157
+O3PipeView:retire:7158
+O3PipeView:fetch:7144:0x017c:0:188:addu  $t2, $t3, $zero
+O3PipeView:decode:7145
+O3PipeView:rename:7145
+O3PipeView:dispatch:7145
+O3PipeView:issue:7151
+O3PipeView:complete:7153
+O3PipeView:retire:7158
+O3PipeView:fetch:7145:0x0180:0:189:bne   $t2, $zero, power_loop
+O3PipeView:decode:7147
+O3PipeView:rename:7147
+O3PipeView:dispatch:7147
+O3PipeView:issue:7154
+O3PipeView:complete:7156
+O3PipeView:retire:7159
+O3PipeView:fetch:7145:0x0184:0:190:sll   $zero, $zero, 0
+O3PipeView:decode:7147
+O3PipeView:rename:7147
+O3PipeView:dispatch:7147
+O3PipeView:issue:7148
+O3PipeView:complete:7150
+O3PipeView:retire:7159
+O3PipeView:fetch:7148:0x016c:0:191:and   $t4, $t2, $t6
+O3PipeView:decode:7149
+O3PipeView:rename:7149
+O3PipeView:dispatch:7149
+O3PipeView:issue:7156
+O3PipeView:complete:7158
+O3PipeView:retire:7160
+O3PipeView:fetch:7149:0x0170:0:192:srlv  $t3, $t2, $a1
+O3PipeView:decode:7150
+O3PipeView:rename:7150
+O3PipeView:dispatch:7150
+O3PipeView:issue:7155
+O3PipeView:complete:7157
+O3PipeView:retire:7160
+O3PipeView:fetch:7149:0x0174:0:193:sllv  $t1, $t1, $a1
+O3PipeView:decode:7150
+O3PipeView:rename:7150
+O3PipeView:dispatch:7150
+O3PipeView:issue:7158
+O3PipeView:complete:7160
+O3PipeView:retire:7161
+O3PipeView:fetch:7150:0x0178:0:194:or    $t1, $t1, $t4
+O3PipeView:decode:7151
+O3PipeView:rename:7151
+O3PipeView:dispatch:7151
+O3PipeView:issue:7162
+O3PipeView:complete:7164
+O3PipeView:retire:7165
+O3PipeView:fetch:7150:0x017c:0:195:addu  $t2, $t3, $zero
+O3PipeView:decode:7151
+O3PipeView:rename:7151
+O3PipeView:dispatch:7151
+O3PipeView:issue:7158
+O3PipeView:complete:7160
+O3PipeView:retire:7165
+O3PipeView:fetch:7151:0x0180:0:196:bne   $t2, $zero, power_loop
+O3PipeView:decode:7153
+O3PipeView:rename:7153
+O3PipeView:dispatch:7153
+O3PipeView:issue:7162
+O3PipeView:complete:7164
+O3PipeView:retire:7166
+O3PipeView:fetch:7151:0x0184:0:197:sll   $zero, $zero, 0
+O3PipeView:decode:7153
+O3PipeView:rename:7153
+O3PipeView:dispatch:7153
+O3PipeView:issue:7154
+O3PipeView:complete:7156
+O3PipeView:retire:7166
+O3PipeView:fetch:7167:0x0188:0:198:j     palindrome_compare
+O3PipeView:decode:7168
+O3PipeView:rename:7168
+O3PipeView:dispatch:7168
+O3PipeView:issue:7169
+O3PipeView:complete:7171
+O3PipeView:retire:7172
+O3PipeView:fetch:7167:0x018c:0:199:sll   $zero, $zero, 0
+O3PipeView:decode:7168
+O3PipeView:rename:7168
+O3PipeView:dispatch:7168
+O3PipeView:issue:7169
+O3PipeView:complete:7171
+O3PipeView:retire:7172
+O3PipeView:fetch:7169:0x01b8:0:200:xor   $t5, $t0, $t1
+O3PipeView:decode:7170
+O3PipeView:rename:7170
+O3PipeView:dispatch:7170
+O3PipeView:issue:7171
+O3PipeView:complete:7173
+O3PipeView:retire:7174
+O3PipeView:fetch:7169:0x01bc:0:201:sltiu $v0, $t5, 1
+O3PipeView:decode:7171
+O3PipeView:rename:7171
+O3PipeView:dispatch:7171
+O3PipeView:issue:7174
+O3PipeView:complete:7176
+O3PipeView:retire:7177
+O3PipeView:fetch:7170:0x01c0:0:202:jr    $ra
+O3PipeView:decode:7171
+O3PipeView:rename:7171
+O3PipeView:dispatch:7171
+O3PipeView:issue:7172
+O3PipeView:complete:7174
+O3PipeView:retire:7177
+O3PipeView:fetch:7170:0x01c4:0:203:sll   $zero, $zero, 0
+O3PipeView:decode:7172
+O3PipeView:rename:7172
+O3PipeView:dispatch:7172
+O3PipeView:issue:7173
+O3PipeView:complete:7175
+O3PipeView:retire:7178
+O3PipeView:fetch:7184:0x0060:0:204:beq   $v0, $zero, check_octal
+O3PipeView:decode:7185
+O3PipeView:rename:7185
+O3PipeView:dispatch:7185
+O3PipeView:issue:7186
+O3PipeView:complete:7188
+O3PipeView:retire:7189
+O3PipeView:fetch:7184:0x0064:0:205:sll   $zero, $zero, 0
+O3PipeView:decode:7185
+O3PipeView:rename:7185
+O3PipeView:dispatch:7185
+O3PipeView:issue:7186
+O3PipeView:complete:7188
+O3PipeView:retire:7189
+O3PipeView:fetch:7185:0x0068:0:206:addiu $s2, $zero, 8
+O3PipeView:decode:7186
+O3PipeView:rename:7186
+O3PipeView:dispatch:7186
+O3PipeView:issue:7187
+O3PipeView:complete:7189
+O3PipeView:retire:7190
+O3PipeView:fetch:7185:0x006c:0:207:addu  $a0, $s0, $zero
+O3PipeView:decode:7186
+O3PipeView:rename:7186
+O3PipeView:dispatch:7186
+O3PipeView:issue:7187
+O3PipeView:complete:7189
+O3PipeView:retire:7190
+O3PipeView:fetch:7186:0x0070:0:208:addiu $a1, $zero, 3
+O3PipeView:decode:7187
+O3PipeView:rename:7187
+O3PipeView:dispatch:7187
+O3PipeView:issue:7188
+O3PipeView:complete:7190
+O3PipeView:retire:7191
+O3PipeView:fetch:7186:0x0074:0:209:jal   is_palindrome
+O3PipeView:decode:7187
+O3PipeView:rename:7187
+O3PipeView:dispatch:7187
+O3PipeView:issue:7188
+O3PipeView:complete:7190
+O3PipeView:retire:7191
+O3PipeView:fetch:7187:0x0078:0:210:sll   $zero, $zero, 0
+O3PipeView:decode:7188
+O3PipeView:rename:7188
+O3PipeView:dispatch:7188
+O3PipeView:issue:7189
+O3PipeView:complete:7191
+O3PipeView:retire:7192
+O3PipeView:fetch:7189:0x014c:0:211:addu  $t0, $a0, $zero
+O3PipeView:decode:7190
+O3PipeView:rename:7190
+O3PipeView:dispatch:7190
+O3PipeView:issue:7191
+O3PipeView:complete:7193
+O3PipeView:retire:7194
+O3PipeView:fetch:7190:0x0150:0:212:addu  $t1, $zero, $zero
+O3PipeView:decode:7191
+O3PipeView:rename:7191
+O3PipeView:dispatch:7191
+O3PipeView:issue:7192
+O3PipeView:complete:7194
+O3PipeView:retire:7195
+O3PipeView:fetch:7190:0x0154:0:213:addu  $t2, $a0, $zero
+O3PipeView:decode:7191
+O3PipeView:rename:7191
+O3PipeView:dispatch:7191
+O3PipeView:issue:7192
+O3PipeView:complete:7194
+O3PipeView:retire:7195
+O3PipeView:fetch:7191:0x0158:0:214:addiu $t5, $zero, 1
+O3PipeView:decode:7192
+O3PipeView:rename:7192
+O3PipeView:dispatch:7192
+O3PipeView:issue:7193
+O3PipeView:complete:7195
+O3PipeView:retire:7196
+O3PipeView:fetch:7191:0x015c:0:215:beq   $a1, $zero, decimal_loop_setup
+O3PipeView:decode:7192
+O3PipeView:rename:7192
+O3PipeView:dispatch:7192
+O3PipeView:issue:7193
+O3PipeView:complete:7195
+O3PipeView:retire:7196
+O3PipeView:fetch:7192:0x0160:0:216:sll   $zero, $zero, 0
+O3PipeView:decode:7193
+O3PipeView:rename:7193
+O3PipeView:dispatch:7193
+O3PipeView:issue:7194
+O3PipeView:complete:7196
+O3PipeView:retire:7197
+O3PipeView:fetch:7192:0x0164:0:217:sllv  $t6, $t5, $a1
+O3PipeView:decode:7193
+O3PipeView:rename:7193
+O3PipeView:dispatch:7193
+O3PipeView:issue:7196
+O3PipeView:complete:7198
+O3PipeView:retire:7199
+O3PipeView:fetch:7193:0x0168:0:218:addiu $t6, $t6, -1
+O3PipeView:decode:7194
+O3PipeView:rename:7194
+O3PipeView:dispatch:7194
+O3PipeView:issue:7199
+O3PipeView:complete:7201
+O3PipeView:retire:7202
+O3PipeView:fetch:7193:0x016c:0:219:and   $t4, $t2, $t6
+O3PipeView:decode:7195
+O3PipeView:rename:7195
+O3PipeView:dispatch:7195
+O3PipeView:issue:7202
+O3PipeView:complete:7204
+O3PipeView:retire:7205
+O3PipeView:fetch:7194:0x0170:0:220:srlv  $t3, $t2, $a1
+O3PipeView:decode:7195
+O3PipeView:rename:7195
+O3PipeView:dispatch:7195
+O3PipeView:issue:7196
+O3PipeView:complete:7198
+O3PipeView:retire:7205
+O3PipeView:fetch:7194:0x0174:0:221:sllv  $t1, $t1, $a1
+O3PipeView:decode:7196
+O3PipeView:rename:7196
+O3PipeView:dispatch:7196
+O3PipeView:issue:7197
+O3PipeView:complete:7199
+O3PipeView:retire:7206
+O3PipeView:fetch:7196:0x0178:0:222:or    $t1, $t1, $t4
+O3PipeView:decode:7197
+O3PipeView:rename:7197
+O3PipeView:dispatch:7197
+O3PipeView:issue:7205
+O3PipeView:complete:7207
+O3PipeView:retire:7208
+O3PipeView:fetch:7196:0x017c:0:223:addu  $t2, $t3, $zero
+O3PipeView:decode:7197
+O3PipeView:rename:7197
+O3PipeView:dispatch:7197
+O3PipeView:issue:7199
+O3PipeView:complete:7201
+O3PipeView:retire:7208
+O3PipeView:fetch:7197:0x0180:0:224:bne   $t2, $zero, power_loop
+O3PipeView:decode:7198
+O3PipeView:rename:7198
+O3PipeView:dispatch:7198
+O3PipeView:issue:7202
+O3PipeView:complete:7204
+O3PipeView:retire:7209
+O3PipeView:fetch:7197:0x0184:0:225:sll   $zero, $zero, 0
+O3PipeView:decode:7198
+O3PipeView:rename:7198
+O3PipeView:dispatch:7198
+O3PipeView:issue:7200
+O3PipeView:complete:7202
+O3PipeView:retire:7209
+O3PipeView:fetch:7199:0x016c:0:226:and   $t4, $t2, $t6
+O3PipeView:decode:7200
+O3PipeView:rename:7200
+O3PipeView:dispatch:7200
+O3PipeView:issue:7203
+O3PipeView:complete:7205
+O3PipeView:retire:7210
+O3PipeView:fetch:7200:0x0170:0:227:srlv  $t3, $t2, $a1
+O3PipeView:decode:7201
+O3PipeView:rename:7201
+O3PipeView:dispatch:7201
+O3PipeView:issue:7203
+O3PipeView:complete:7205
+O3PipeView:retire:7210
+O3PipeView:fetch:7200:0x0174:0:228:sllv  $t1, $t1, $a1
+O3PipeView:decode:7201
+O3PipeView:rename:7201
+O3PipeView:dispatch:7201
+O3PipeView:issue:7208
+O3PipeView:complete:7210
+O3PipeView:retire:7211
+O3PipeView:fetch:7201:0x0178:0:229:or    $t1, $t1, $t4
+O3PipeView:decode:7202
+O3PipeView:rename:7202
+O3PipeView:dispatch:7202
+O3PipeView:issue:7211
+O3PipeView:complete:7213
+O3PipeView:retire:7214
+O3PipeView:fetch:7201:0x017c:0:230:addu  $t2, $t3, $zero
+O3PipeView:decode:7202
+O3PipeView:rename:7202
+O3PipeView:dispatch:7202
+O3PipeView:issue:7206
+O3PipeView:complete:7208
+O3PipeView:retire:7214
+O3PipeView:fetch:7202:0x0180:0:231:bne   $t2, $zero, power_loop
+O3PipeView:decode:7203
+O3PipeView:rename:7203
+O3PipeView:dispatch:7203
+O3PipeView:issue:7209
+O3PipeView:complete:7211
+O3PipeView:retire:7215
+O3PipeView:fetch:7202:0x0184:0:232:sll   $zero, $zero, 0
+O3PipeView:decode:7203
+O3PipeView:rename:7203
+O3PipeView:dispatch:7203
+O3PipeView:issue:7204
+O3PipeView:complete:7206
+O3PipeView:retire:7215
+O3PipeView:fetch:7204:0x016c:0:233:and   $t4, $t2, $t6
+O3PipeView:decode:7205
+O3PipeView:rename:7205
+O3PipeView:dispatch:7205
+O3PipeView:issue:7210
+O3PipeView:complete:7212
+O3PipeView:retire:7216
+O3PipeView:fetch:7205:0x0170:0:234:srlv  $t3, $t2, $a1
+O3PipeView:decode:7206
+O3PipeView:rename:7206
+O3PipeView:dispatch:7206
+O3PipeView:issue:7209
+O3PipeView:complete:7211
+O3PipeView:retire:7216
+O3PipeView:fetch:7205:0x0174:0:235:sllv  $t1, $t1, $a1
+O3PipeView:decode:7206
+O3PipeView:rename:7206
+O3PipeView:dispatch:7206
+O3PipeView:issue:7214
+O3PipeView:complete:7216
+O3PipeView:retire:7217
+O3PipeView:fetch:7206:0x0178:0:236:or    $t1, $t1, $t4
+O3PipeView:decode:7207
+O3PipeView:rename:7207
+O3PipeView:dispatch:7207
+O3PipeView:issue:7217
+O3PipeView:complete:7219
+O3PipeView:retire:7220
+O3PipeView:fetch:7206:0x017c:0:237:addu  $t2, $t3, $zero
+O3PipeView:decode:7207
+O3PipeView:rename:7207
+O3PipeView:dispatch:7207
+O3PipeView:issue:7212
+O3PipeView:complete:7214
+O3PipeView:retire:7220
+O3PipeView:fetch:7207:0x0180:0:238:bne   $t2, $zero, power_loop
+O3PipeView:decode:7209
+O3PipeView:rename:7209
+O3PipeView:dispatch:7209
+O3PipeView:issue:7215
+O3PipeView:complete:7217
+O3PipeView:retire:7221
+O3PipeView:fetch:7207:0x0184:0:239:sll   $zero, $zero, 0
+O3PipeView:decode:7209
+O3PipeView:rename:7209
+O3PipeView:dispatch:7209
+O3PipeView:issue:7210
+O3PipeView:complete:7212
+O3PipeView:retire:7221
+O3PipeView:fetch:7222:0x0188:0:240:j     palindrome_compare
+O3PipeView:decode:7223
+O3PipeView:rename:7223
+O3PipeView:dispatch:7223
+O3PipeView:issue:7224
+O3PipeView:complete:7226
+O3PipeView:retire:7227
+O3PipeView:fetch:7222:0x018c:0:241:sll   $zero, $zero, 0
+O3PipeView:decode:7223
+O3PipeView:rename:7223
+O3PipeView:dispatch:7223
+O3PipeView:issue:7224
+O3PipeView:complete:7226
+O3PipeView:retire:7227
+O3PipeView:fetch:7224:0x01b8:0:242:xor   $t5, $t0, $t1
+O3PipeView:decode:7225
+O3PipeView:rename:7225
+O3PipeView:dispatch:7225
+O3PipeView:issue:7226
+O3PipeView:complete:7228
+O3PipeView:retire:7229
+O3PipeView:fetch:7224:0x01bc:0:243:sltiu $v0, $t5, 1
+O3PipeView:decode:7226
+O3PipeView:rename:7226
+O3PipeView:dispatch:7226
+O3PipeView:issue:7229
+O3PipeView:complete:7231
+O3PipeView:retire:7232
+O3PipeView:fetch:7225:0x01c0:0:244:jr    $ra
+O3PipeView:decode:7226
+O3PipeView:rename:7226
+O3PipeView:dispatch:7226
+O3PipeView:issue:7227
+O3PipeView:complete:7229
+O3PipeView:retire:7232
+O3PipeView:fetch:7225:0x01c4:0:245:sll   $zero, $zero, 0
+O3PipeView:decode:7227
+O3PipeView:rename:7227
+O3PipeView:dispatch:7227
+O3PipeView:issue:7228
+O3PipeView:complete:7230
+O3PipeView:retire:7233
+O3PipeView:fetch:7240:0x007c:0:246:beq   $v0, $zero, check_decimal
+O3PipeView:decode:7241
+O3PipeView:rename:7241
+O3PipeView:dispatch:7241
+O3PipeView:issue:7242
+O3PipeView:complete:7244
+O3PipeView:retire:7245
+O3PipeView:fetch:7241:0x0080:0:247:sll   $zero, $zero, 0
+O3PipeView:decode:7242
+O3PipeView:rename:7242
+O3PipeView:dispatch:7242
+O3PipeView:issue:7243
+O3PipeView:complete:7245
+O3PipeView:retire:7246
+O3PipeView:fetch:7247:0x0088:0:248:addu  $a0, $s0, $zero
+O3PipeView:decode:7248
+O3PipeView:rename:7248
+O3PipeView:dispatch:7248
+O3PipeView:issue:7249
+O3PipeView:complete:7251
+O3PipeView:retire:7252
+O3PipeView:fetch:7247:0x008c:0:249:addu  $a1, $zero, $zero
+O3PipeView:decode:7248
+O3PipeView:rename:7248
+O3PipeView:dispatch:7248
+O3PipeView:issue:7249
+O3PipeView:complete:7251
+O3PipeView:retire:7252
+O3PipeView:fetch:7248:0x0090:0:250:jal   is_palindrome
+O3PipeView:decode:7249
+O3PipeView:rename:7249
+O3PipeView:dispatch:7249
+O3PipeView:issue:7250
+O3PipeView:complete:7252
+O3PipeView:retire:7253
+O3PipeView:fetch:7248:0x0094:0:251:sll   $zero, $zero, 0
+O3PipeView:decode:7249
+O3PipeView:rename:7249
+O3PipeView:dispatch:7249
+O3PipeView:issue:7250
+O3PipeView:complete:7252
+O3PipeView:retire:7253
+O3PipeView:fetch:7250:0x014c:0:252:addu  $t0, $a0, $zero
+O3PipeView:decode:7251
+O3PipeView:rename:7251
+O3PipeView:dispatch:7251
+O3PipeView:issue:7252
+O3PipeView:complete:7254
+O3PipeView:retire:7255
+O3PipeView:fetch:7251:0x0150:0:253:addu  $t1, $zero, $zero
+O3PipeView:decode:7252
+O3PipeView:rename:7252
+O3PipeView:dispatch:7252
+O3PipeView:issue:7253
+O3PipeView:complete:7255
+O3PipeView:retire:7256
+O3PipeView:fetch:7251:0x0154:0:254:addu  $t2, $a0, $zero
+O3PipeView:decode:7252
+O3PipeView:rename:7252
+O3PipeView:dispatch:7252
+O3PipeView:issue:7253
+O3PipeView:complete:7255
+O3PipeView:retire:7256
+O3PipeView:fetch:7252:0x0158:0:255:addiu $t5, $zero, 1
+O3PipeView:decode:7253
+O3PipeView:rename:7253
+O3PipeView:dispatch:7253
+O3PipeView:issue:7254
+O3PipeView:complete:7256
+O3PipeView:retire:7257
+O3PipeView:fetch:7252:0x015c:0:256:beq   $a1, $zero, decimal_loop_setup
+O3PipeView:decode:7253
+O3PipeView:rename:7253
+O3PipeView:dispatch:7253
+O3PipeView:issue:7254
+O3PipeView:complete:7256
+O3PipeView:retire:7257
+O3PipeView:fetch:7253:0x0160:0:257:sll   $zero, $zero, 0
+O3PipeView:decode:7254
+O3PipeView:rename:7254
+O3PipeView:dispatch:7254
+O3PipeView:issue:7255
+O3PipeView:complete:7257
+O3PipeView:retire:7258
+O3PipeView:fetch:7259:0x0190:0:258:addiu $t7, $zero, 10
+O3PipeView:decode:7260
+O3PipeView:rename:7260
+O3PipeView:dispatch:7260
+O3PipeView:issue:7261
+O3PipeView:complete:7263
+O3PipeView:retire:7264
+O3PipeView:fetch:7259:0x0194:0:259:divu  $t3, $t2, $t7
+O3PipeView:decode:7261
+O3PipeView:rename:7261
+O3PipeView:dispatch:7261
+O3PipeView:issue:7264
+O3PipeView:complete:7274
+O3PipeView:retire:7275
+O3PipeView:fetch:7260:0x0198:0:260:modu  $t4, $t2, $t7
+O3PipeView:decode:7261
+O3PipeView:rename:7261
+O3PipeView:dispatch:7261
+O3PipeView:issue:7265
+O3PipeView:complete:7275
+O3PipeView:retire:7276
+O3PipeView:fetch:7260:0x019c:0:261:sll   $t5, $t1, 3
+O3PipeView:decode:7262
+O3PipeView:rename:7262
+O3PipeView:dispatch:7262
+O3PipeView:issue:7263
+O3PipeView:complete:7265
+O3PipeView:retire:7276
+O3PipeView:fetch:7262:0x01a0:0:262:sll   $t6, $t1, 1
+O3PipeView:decode:7263
+O3PipeView:rename:7263
+O3PipeView:dispatch:7263
+O3PipeView:issue:7264
+O3PipeView:complete:7266
+O3PipeView:retire:7277
+O3PipeView:fetch:7262:0x01a4:0:263:addu  $t1, $t5, $t6
+O3PipeView:decode:7264
+O3PipeView:rename:7264
+O3PipeView:dispatch:7264
+O3PipeView:issue:7267
+O3PipeView:complete:7269
+O3PipeView:retire:7277
+O3PipeView:fetch:7263:0x01a8:0:264:addu  $t1, $t1, $t4
+O3PipeView:decode:7265
+O3PipeView:rename:7265
+O3PipeView:dispatch:7265
+O3PipeView:issue:7276
+O3PipeView:complete:7278
+O3PipeView:retire:7279
+O3PipeView:fetch:7263:0x01ac:0:265:addu  $t2, $t3, $zero
+O3PipeView:decode:7265
+O3PipeView:rename:7265
+O3PipeView:dispatch:7265
+O3PipeView:issue:7275
+O3PipeView:complete:7277
+O3PipeView:retire:7279
+O3PipeView:fetch:7265:0x01b0:0:266:bne   $t2, $zero, decimal_loop
+O3PipeView:decode:7266
+O3PipeView:rename:7266
+O3PipeView:dispatch:7266
+O3PipeView:issue:7279
+O3PipeView:complete:7281
+O3PipeView:retire:7282
+O3PipeView:fetch:7265:0x01b4:0:267:sll   $zero, $zero, 0
+O3PipeView:decode:7266
+O3PipeView:rename:7266
+O3PipeView:dispatch:7266
+O3PipeView:issue:7267
+O3PipeView:complete:7269
+O3PipeView:retire:7282
+O3PipeView:fetch:7267:0x0194:0:268:divu  $t3, $t2, $t7
+O3PipeView:decode:7268
+O3PipeView:rename:7268
+O3PipeView:dispatch:7268
+O3PipeView:issue:7280
+O3PipeView:complete:7290
+O3PipeView:retire:7291
+O3PipeView:fetch:7268:0x0198:0:269:modu  $t4, $t2, $t7
+O3PipeView:decode:7269
+O3PipeView:rename:7269
+O3PipeView:dispatch:7269
+O3PipeView:issue:7278
+O3PipeView:complete:7288
+O3PipeView:retire:7291
+O3PipeView:fetch:7268:0x019c:0:270:sll   $t5, $t1, 3
+O3PipeView:decode:7269
+O3PipeView:rename:7269
+O3PipeView:dispatch:7269
+O3PipeView:issue:7280
+O3PipeView:complete:7282
+O3PipeView:retire:7292
+O3PipeView:fetch:7269:0x01a0:0:271:sll   $t6, $t1, 1
+O3PipeView:decode:7270
+O3PipeView:rename:7270
+O3PipeView:dispatch:7270
+O3PipeView:issue:7279
+O3PipeView:complete:7281
+O3PipeView:retire:7292
+O3PipeView:fetch:7269:0x01a4:0:272:addu  $t1, $t5, $t6
+O3PipeView:decode:7271
+O3PipeView:rename:7271
+O3PipeView:dispatch:7271
+O3PipeView:issue:7283
+O3PipeView:complete:7285
+O3PipeView:retire:7293
+O3PipeView:fetch:7270:0x01a8:0:273:addu  $t1, $t1, $t4
+O3PipeView:decode:7272
+O3PipeView:rename:7272
+O3PipeView:dispatch:7272
+O3PipeView:issue:7289
+O3PipeView:complete:7291
+O3PipeView:retire:7293
+O3PipeView:fetch:7270:0x01ac:0:274:addu  $t2, $t3, $zero
+O3PipeView:decode:7272
+O3PipeView:rename:7272
+O3PipeView:dispatch:7272
+O3PipeView:issue:7291
+O3PipeView:complete:7293
+O3PipeView:retire:7294
+O3PipeView:fetch:7272:0x01b0:0:275:bne   $t2, $zero, decimal_loop
+O3PipeView:decode:7276
+O3PipeView:rename:7276
+O3PipeView:dispatch:7276
+O3PipeView:issue:7294
+O3PipeView:complete:7296
+O3PipeView:retire:7297
+O3PipeView:fetch:7272:0x01b4:0:276:sll   $zero, $zero, 0
+O3PipeView:decode:7277
+O3PipeView:rename:7277
+O3PipeView:dispatch:7277
+O3PipeView:issue:7278
+O3PipeView:complete:7280
+O3PipeView:retire:7297
+O3PipeView:fetch:7278:0x0194:0:277:divu  $t3, $t2, $t7
+O3PipeView:decode:7279
+O3PipeView:rename:7279
+O3PipeView:dispatch:7279
+O3PipeView:issue:7295
+O3PipeView:complete:7305
+O3PipeView:retire:7306
+O3PipeView:fetch:7279:0x0198:0:278:modu  $t4, $t2, $t7
+O3PipeView:decode:7280
+O3PipeView:rename:7280
+O3PipeView:dispatch:7280
+O3PipeView:issue:7294
+O3PipeView:complete:7304
+O3PipeView:retire:7306
+O3PipeView:fetch:7279:0x019c:0:279:sll   $t5, $t1, 3
+O3PipeView:decode:7280
+O3PipeView:rename:7280
+O3PipeView:dispatch:7280
+O3PipeView:issue:7292
+O3PipeView:complete:7294
+O3PipeView:retire:7307
+O3PipeView:fetch:7280:0x01a0:0:280:sll   $t6, $t1, 1
+O3PipeView:decode:7281
+O3PipeView:rename:7281
+O3PipeView:dispatch:7281
+O3PipeView:issue:7292
+O3PipeView:complete:7294
+O3PipeView:retire:7307
+O3PipeView:fetch:7280:0x01a4:0:281:addu  $t1, $t5, $t6
+O3PipeView:decode:7282
+O3PipeView:rename:7282
+O3PipeView:dispatch:7282
+O3PipeView:issue:7295
+O3PipeView:complete:7297
+O3PipeView:retire:7308
+O3PipeView:fetch:7281:0x01a8:0:282:addu  $t1, $t1, $t4
+O3PipeView:decode:7283
+O3PipeView:rename:7283
+O3PipeView:dispatch:7283
+O3PipeView:issue:7305
+O3PipeView:complete:7307
+O3PipeView:retire:7308
+O3PipeView:fetch:7281:0x01ac:0:283:addu  $t2, $t3, $zero
+O3PipeView:decode:7283
+O3PipeView:rename:7283
+O3PipeView:dispatch:7283
+O3PipeView:issue:7306
+O3PipeView:complete:7308
+O3PipeView:retire:7309
+O3PipeView:fetch:7283:0x01b0:0:284:bne   $t2, $zero, decimal_loop
+O3PipeView:decode:7292
+O3PipeView:rename:7292
+O3PipeView:dispatch:7292
+O3PipeView:issue:7309
+O3PipeView:complete:7311
+O3PipeView:retire:7312
+O3PipeView:fetch:7283:0x01b4:0:285:sll   $zero, $zero, 0
+O3PipeView:decode:7292
+O3PipeView:rename:7292
+O3PipeView:dispatch:7292
+O3PipeView:issue:7293
+O3PipeView:complete:7295
+O3PipeView:retire:7312
+O3PipeView:fetch:7313:0x01b8:0:286:xor   $t5, $t0, $t1
+O3PipeView:decode:7314
+O3PipeView:rename:7314
+O3PipeView:dispatch:7314
+O3PipeView:issue:7315
+O3PipeView:complete:7317
+O3PipeView:retire:7318
+O3PipeView:fetch:7313:0x01bc:0:287:sltiu $v0, $t5, 1
+O3PipeView:decode:7315
+O3PipeView:rename:7315
+O3PipeView:dispatch:7315
+O3PipeView:issue:7318
+O3PipeView:complete:7320
+O3PipeView:retire:7321
+O3PipeView:fetch:7314:0x01c0:0:288:jr    $ra
+O3PipeView:decode:7315
+O3PipeView:rename:7315
+O3PipeView:dispatch:7315
+O3PipeView:issue:7316
+O3PipeView:complete:7318
+O3PipeView:retire:7321
+O3PipeView:fetch:7314:0x01c4:0:289:sll   $zero, $zero, 0
+O3PipeView:decode:7316
+O3PipeView:rename:7316
+O3PipeView:dispatch:7316
+O3PipeView:issue:7317
+O3PipeView:complete:7319
+O3PipeView:retire:7322
+O3PipeView:fetch:7323:0x0098:0:290:beq   $v0, $zero, check_hexadecimal
+O3PipeView:decode:7324
+O3PipeView:rename:7324
+O3PipeView:dispatch:7324
+O3PipeView:issue:7325
+O3PipeView:complete:7327
+O3PipeView:retire:7328
+O3PipeView:fetch:7323:0x009c:0:291:sll   $zero, $zero, 0
+O3PipeView:decode:7324
+O3PipeView:rename:7324
+O3PipeView:dispatch:7324
+O3PipeView:issue:7325
+O3PipeView:complete:7327
+O3PipeView:retire:7328
+O3PipeView:fetch:7324:0x00a0:0:292:ori   $s2, $s2, 2
+O3PipeView:decode:7325
+O3PipeView:rename:7325
+O3PipeView:dispatch:7325
+O3PipeView:issue:7326
+O3PipeView:complete:7328
+O3PipeView:retire:7329
+O3PipeView:fetch:7324:0x00a4:0:293:addu  $a0, $s0, $zero
+O3PipeView:decode:7325
+O3PipeView:rename:7325
+O3PipeView:dispatch:7325
+O3PipeView:issue:7326
+O3PipeView:complete:7328
+O3PipeView:retire:7329
+O3PipeView:fetch:7325:0x00a8:0:294:addiu $a1, $zero, 4
+O3PipeView:decode:7326
+O3PipeView:rename:7326
+O3PipeView:dispatch:7326
+O3PipeView:issue:7327
+O3PipeView:complete:7329
+O3PipeView:retire:7330
+O3PipeView:fetch:7325:0x00ac:0:295:jal   is_palindrome
+O3PipeView:decode:7326
+O3PipeView:rename:7326
+O3PipeView:dispatch:7326
+O3PipeView:issue:7327
+O3PipeView:complete:7329
+O3PipeView:retire:7330
+O3PipeView:fetch:7326:0x00b0:0:296:sll   $zero, $zero, 0
+O3PipeView:decode:7327
+O3PipeView:rename:7327
+O3PipeView:dispatch:7327
+O3PipeView:issue:7328
+O3PipeView:complete:7330
+O3PipeView:retire:7331
+O3PipeView:fetch:7328:0x014c:0:297:addu  $t0, $a0, $zero
+O3PipeView:decode:7329
+O3PipeView:rename:7329
+O3PipeView:dispatch:7329
+O3PipeView:issue:7330
+O3PipeView:complete:7332
+O3PipeView:retire:7333
+O3PipeView:fetch:7329:0x0150:0:298:addu  $t1, $zero, $zero
+O3PipeView:decode:7330
+O3PipeView:rename:7330
+O3PipeView:dispatch:7330
+O3PipeView:issue:7331
+O3PipeView:complete:7333
+O3PipeView:retire:7334
+O3PipeView:fetch:7329:0x0154:0:299:addu  $t2, $a0, $zero
+O3PipeView:decode:7330
+O3PipeView:rename:7330
+O3PipeView:dispatch:7330
+O3PipeView:issue:7331
+O3PipeView:complete:7333
+O3PipeView:retire:7334
+O3PipeView:fetch:7330:0x0158:0:300:addiu $t5, $zero, 1
+O3PipeView:decode:7331
+O3PipeView:rename:7331
+O3PipeView:dispatch:7331
+O3PipeView:issue:7332
+O3PipeView:complete:7334
+O3PipeView:retire:7335
+O3PipeView:fetch:7330:0x015c:0:301:beq   $a1, $zero, decimal_loop_setup
+O3PipeView:decode:7331
+O3PipeView:rename:7331
+O3PipeView:dispatch:7331
+O3PipeView:issue:7332
+O3PipeView:complete:7334
+O3PipeView:retire:7335
+O3PipeView:fetch:7331:0x0160:0:302:sll   $zero, $zero, 0
+O3PipeView:decode:7332
+O3PipeView:rename:7332
+O3PipeView:dispatch:7332
+O3PipeView:issue:7333
+O3PipeView:complete:7335
+O3PipeView:retire:7336
+O3PipeView:fetch:7331:0x0164:0:303:sllv  $t6, $t5, $a1
+O3PipeView:decode:7332
+O3PipeView:rename:7332
+O3PipeView:dispatch:7332
+O3PipeView:issue:7335
+O3PipeView:complete:7337
+O3PipeView:retire:7338
+O3PipeView:fetch:7332:0x0168:0:304:addiu $t6, $t6, -1
+O3PipeView:decode:7333
+O3PipeView:rename:7333
+O3PipeView:dispatch:7333
+O3PipeView:issue:7338
+O3PipeView:complete:7340
+O3PipeView:retire:7341
+O3PipeView:fetch:7332:0x016c:0:305:and   $t4, $t2, $t6
+O3PipeView:decode:7334
+O3PipeView:rename:7334
+O3PipeView:dispatch:7334
+O3PipeView:issue:7341
+O3PipeView:complete:7343
+O3PipeView:retire:7344
+O3PipeView:fetch:7333:0x0170:0:306:srlv  $t3, $t2, $a1
+O3PipeView:decode:7334
+O3PipeView:rename:7334
+O3PipeView:dispatch:7334
+O3PipeView:issue:7335
+O3PipeView:complete:7337
+O3PipeView:retire:7344
+O3PipeView:fetch:7333:0x0174:0:307:sllv  $t1, $t1, $a1
+O3PipeView:decode:7335
+O3PipeView:rename:7335
+O3PipeView:dispatch:7335
+O3PipeView:issue:7336
+O3PipeView:complete:7338
+O3PipeView:retire:7345
+O3PipeView:fetch:7335:0x0178:0:308:or    $t1, $t1, $t4
+O3PipeView:decode:7336
+O3PipeView:rename:7336
+O3PipeView:dispatch:7336
+O3PipeView:issue:7344
+O3PipeView:complete:7346
+O3PipeView:retire:7347
+O3PipeView:fetch:7335:0x017c:0:309:addu  $t2, $t3, $zero
+O3PipeView:decode:7336
+O3PipeView:rename:7336
+O3PipeView:dispatch:7336
+O3PipeView:issue:7338
+O3PipeView:complete:7340
+O3PipeView:retire:7347
+O3PipeView:fetch:7336:0x0180:0:310:bne   $t2, $zero, power_loop
+O3PipeView:decode:7337
+O3PipeView:rename:7337
+O3PipeView:dispatch:7337
+O3PipeView:issue:7341
+O3PipeView:complete:7343
+O3PipeView:retire:7348
+O3PipeView:fetch:7336:0x0184:0:311:sll   $zero, $zero, 0
+O3PipeView:decode:7337
+O3PipeView:rename:7337
+O3PipeView:dispatch:7337
+O3PipeView:issue:7339
+O3PipeView:complete:7341
+O3PipeView:retire:7348
+O3PipeView:fetch:7338:0x016c:0:312:and   $t4, $t2, $t6
+O3PipeView:decode:7339
+O3PipeView:rename:7339
+O3PipeView:dispatch:7339
+O3PipeView:issue:7342
+O3PipeView:complete:7344
+O3PipeView:retire:7349
+O3PipeView:fetch:7339:0x0170:0:313:srlv  $t3, $t2, $a1
+O3PipeView:decode:7340
+O3PipeView:rename:7340
+O3PipeView:dispatch:7340
+O3PipeView:issue:7342
+O3PipeView:complete:7344
+O3PipeView:retire:7349
+O3PipeView:fetch:7339:0x0174:0:314:sllv  $t1, $t1, $a1
+O3PipeView:decode:7340
+O3PipeView:rename:7340
+O3PipeView:dispatch:7340
+O3PipeView:issue:7347
+O3PipeView:complete:7349
+O3PipeView:retire:7350
+O3PipeView:fetch:7340:0x0178:0:315:or    $t1, $t1, $t4
+O3PipeView:decode:7341
+O3PipeView:rename:7341
+O3PipeView:dispatch:7341
+O3PipeView:issue:7350
+O3PipeView:complete:7352
+O3PipeView:retire:7353
+O3PipeView:fetch:7340:0x017c:0:316:addu  $t2, $t3, $zero
+O3PipeView:decode:7341
+O3PipeView:rename:7341
+O3PipeView:dispatch:7341
+O3PipeView:issue:7345
+O3PipeView:complete:7347
+O3PipeView:retire:7353
+O3PipeView:fetch:7341:0x0180:0:317:bne   $t2, $zero, power_loop
+O3PipeView:decode:7342
+O3PipeView:rename:7342
+O3PipeView:dispatch:7342
+O3PipeView:issue:7348
+O3PipeView:complete:7350
+O3PipeView:retire:7354
+O3PipeView:fetch:7341:0x0184:0:318:sll   $zero, $zero, 0
+O3PipeView:decode:7342
+O3PipeView:rename:7342
+O3PipeView:dispatch:7342
+O3PipeView:issue:7343
+O3PipeView:complete:7345
+O3PipeView:retire:7354
+O3PipeView:fetch:7343:0x016c:0:319:and   $t4, $t2, $t6
+O3PipeView:decode:7344
+O3PipeView:rename:7344
+O3PipeView:dispatch:7344
+O3PipeView:issue:7349
+O3PipeView:complete:7351
+O3PipeView:retire:7355
+O3PipeView:fetch:7344:0x0170:0:320:srlv  $t3, $t2, $a1
+O3PipeView:decode:7345
+O3PipeView:rename:7345
+O3PipeView:dispatch:7345
+O3PipeView:issue:7348
+O3PipeView:complete:7350
+O3PipeView:retire:7355
+O3PipeView:fetch:7344:0x0174:0:321:sllv  $t1, $t1, $a1
+O3PipeView:decode:7345
+O3PipeView:rename:7345
+O3PipeView:dispatch:7345
+O3PipeView:issue:7353
+O3PipeView:complete:7355
+O3PipeView:retire:7356
+O3PipeView:fetch:7345:0x0178:0:322:or    $t1, $t1, $t4
+O3PipeView:decode:7346
+O3PipeView:rename:7346
+O3PipeView:dispatch:7346
+O3PipeView:issue:7356
+O3PipeView:complete:7358
+O3PipeView:retire:7359
+O3PipeView:fetch:7345:0x017c:0:323:addu  $t2, $t3, $zero
+O3PipeView:decode:7346
+O3PipeView:rename:7346
+O3PipeView:dispatch:7346
+O3PipeView:issue:7351
+O3PipeView:complete:7353
+O3PipeView:retire:7359
+O3PipeView:fetch:7346:0x0180:0:324:bne   $t2, $zero, power_loop
+O3PipeView:decode:7348
+O3PipeView:rename:7348
+O3PipeView:dispatch:7348
+O3PipeView:issue:7354
+O3PipeView:complete:7356
+O3PipeView:retire:7360
+O3PipeView:fetch:7346:0x0184:0:325:sll   $zero, $zero, 0
+O3PipeView:decode:7348
+O3PipeView:rename:7348
+O3PipeView:dispatch:7348
+O3PipeView:issue:7349
+O3PipeView:complete:7351
+O3PipeView:retire:7360
+O3PipeView:fetch:7361:0x0188:0:326:j     palindrome_compare
+O3PipeView:decode:7362
+O3PipeView:rename:7362
+O3PipeView:dispatch:7362
+O3PipeView:issue:7363
+O3PipeView:complete:7365
+O3PipeView:retire:7366
+O3PipeView:fetch:7361:0x018c:0:327:sll   $zero, $zero, 0
+O3PipeView:decode:7362
+O3PipeView:rename:7362
+O3PipeView:dispatch:7362
+O3PipeView:issue:7363
+O3PipeView:complete:7365
+O3PipeView:retire:7366
+O3PipeView:fetch:7363:0x01b8:0:328:xor   $t5, $t0, $t1
+O3PipeView:decode:7364
+O3PipeView:rename:7364
+O3PipeView:dispatch:7364
+O3PipeView:issue:7365
+O3PipeView:complete:7367
+O3PipeView:retire:7368
+O3PipeView:fetch:7363:0x01bc:0:329:sltiu $v0, $t5, 1
+O3PipeView:decode:7365
+O3PipeView:rename:7365
+O3PipeView:dispatch:7365
+O3PipeView:issue:7368
+O3PipeView:complete:7370
+O3PipeView:retire:7371
+O3PipeView:fetch:7364:0x01c0:0:330:jr    $ra
+O3PipeView:decode:7365
+O3PipeView:rename:7365
+O3PipeView:dispatch:7365
+O3PipeView:issue:7366
+O3PipeView:complete:7368
+O3PipeView:retire:7371
+O3PipeView:fetch:7364:0x01c4:0:331:sll   $zero, $zero, 0
+O3PipeView:decode:7366
+O3PipeView:rename:7366
+O3PipeView:dispatch:7366
+O3PipeView:issue:7367
+O3PipeView:complete:7369
+O3PipeView:retire:7372
+O3PipeView:fetch:7373:0x00b4:0:332:beq   $v0, $zero, show_result
+O3PipeView:decode:7374
+O3PipeView:rename:7374
+O3PipeView:dispatch:7374
+O3PipeView:issue:7375
+O3PipeView:complete:7377
+O3PipeView:retire:7378
+O3PipeView:fetch:7374:0x00b8:0:333:sll   $zero, $zero, 0
+O3PipeView:decode:7375
+O3PipeView:rename:7375
+O3PipeView:dispatch:7375
+O3PipeView:issue:7376
+O3PipeView:complete:7378
+O3PipeView:retire:7379

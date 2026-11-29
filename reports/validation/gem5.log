@@ -1,0 +1,11 @@
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 23.0.1.0
+gem5 compiled Nov 29 2026 21:52:50
+gem5 started Nov 29 2026 22:04:43
+gem5 executing on midway, pid 31
+command line: build/MIPS/gem5.opt -d /tmp/mimas-gem5-smoke -c 'from m5.defines import buildEnv; assert buildEnv["USE_MIPS_ISA"]; print("MIPS ISA enabled")'
+
+info: Standard input is not a terminal, disabling listeners.
+MIPS ISA enabled
