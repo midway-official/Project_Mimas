@@ -4,7 +4,7 @@
 
 MIMAS is a small out-of-order MIPS32 core.
 
-开题讲解见 [MIMAS 处理器图解（8 页 PDF）](reports/MIMAS-开题讲义.pdf)。
+开题讲义结合正式版的架构总图和 RTL 仿真时间线，讲解从取指到顺序提交的完整过程。[8 页 PDF](reports/乱序处理器开题讲义.pdf) · [高清 PNG](reports/处理器架构图.png) · [矢量 SVG](reports/处理器架构图.svg)
 
 ## Vivado 交付工程
 
